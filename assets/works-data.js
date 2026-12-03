@@ -71,7 +71,7 @@ window.ALLLIGHT_MAP_DATA = [
   // ▼ 長崎県（九州・新規受注）
   { pref:"長崎県", name:"防衛省施設 電気設備工事", client:"防衛省（九州防衛局）", type:"工事", status:"受注（新規）", photo:"/assets/photos/noimage-general.svg", desc:"九州・長崎県の防衛省（九州防衛局）案件を新規受注。北海道から九州まで、全国の防衛省施設に対応します。" },
   { pref:"兵庫県", name:"からと住宅 工事", client:"", type:"工事", status:"受注・施工中", photo:"/assets/photos/noimage-general.svg" },
-  { pref:"兵庫県", areas:["kobe"], name:"理化学研究所 工事（神戸）", client:"国立研究開発法人 理化学研究所", type:"工事", status:"施工実績", photo:"/assets/photos/noimage-shomei.svg" },
+  { pref:"兵庫県", areas:["kobe"], name:"理化学研究所 工事（神戸）", client:"国立研究開発法人 理化学研究所", type:"工事", status:"施工実績", photo:"/assets/photos/rikaken-panel.jpg" },
   { pref:"京都府", name:"福知山駐屯地 光ケーブル配線工事", client:"陸上自衛隊（防衛省）", type:"役務", status:"施工実績", photo:"/assets/photos/noimage-shomei.svg" },
   { pref:"東京都", name:"大久保駐屯地 踏切の工事", client:"陸上自衛隊（防衛省）", type:"役務", status:"施工実績", photo:"/assets/photos/okubo-crossing-blur.jpg" },
   { pref:"兵庫県", areas:["itami"], name:"伊丹駐屯地 照明器具一式（物品）", client:"陸上自衛隊（防衛省）", type:"物品", status:"施工実績", photo:"/assets/photos/noimage-shomei.svg" },
