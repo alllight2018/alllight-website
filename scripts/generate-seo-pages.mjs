@@ -185,8 +185,8 @@ function renderAreaPage(area, allAreas, services = [], works = []) {
   // ヒーロー写真を地域ごとにローテーション（毎回同じ写真にならないよう変化をつける）
   const heroPhotos = [
     "/assets/photos/building-night.jpg", "/assets/photos/work-cubicle.jpg", "/assets/photos/work-cubicle.jpg",
-    "/assets/photos/work-chuokansen-lightup.jpg", "/assets/photos/sekou-kanri.jpg", "/assets/photos/work-hiyodori-tunnel.jpg",
-    "/assets/photos/work-higashinada-shomei.jpg", "/assets/photos/work-iwazono-cubicle.jpg"
+    "/assets/photos/work-chuokansen-lightup-blur.jpg", "/assets/photos/sekou-kanri.jpg", "/assets/photos/work-hiyodori-tunnel-blur.jpg",
+    "/assets/photos/work-higashinada-shomei.jpg", "/assets/photos/work-iwazono-cubicle-blur.jpg"
   ];
   const heroImg = heroPhotos[Math.max(0, allAreas.indexOf(area)) % heroPhotos.length];
 
