@@ -84,7 +84,7 @@ window.ALLLIGHT_MAP_DATA = [
   { pref:"大阪府", name:"八戸ノ里マンション（電気設備）", client:"株式会社松本組", type:"工事", status:"受注・施工中", photo:"/assets/photos/noimage-general.svg", desc:"民間マンション（ファミリー向け100件）の電気設備を施工。" },
   { pref:"大阪府", name:"門真市三ツ島計画（電気設備）", client:"株式会社松本組", type:"工事", status:"受注・施工中", photo:"/assets/photos/noimage-general.svg", desc:"民間マンション（ファミリー向け156件）の電気設備を施工。" },
   { pref:"兵庫県", areas:["ashiya"], name:"ルナ・ホールホワイエ等 照明設備改修工事", client:"芦屋市", type:"工事", status:"受注・施工中", photo:"/assets/photos/noimage-general.svg" },
-  { pref:"兵庫県", areas:["kobe","kobe-chuoku"], name:"三宮中央通り駐車場 一斉開放弁取替業務", client:"神戸市道路公社", type:"役務", status:"施工実績", photo:"/assets/photos/noimage-bosai.svg", desc:"三宮中央通り駐車場の泡消火設備（一斉開放弁）の取替業務を完了。" },
+  { pref:"兵庫県", areas:["kobe","kobe-chuoku"], name:"三宮中央通り駐車場 一斉開放弁取替業務", client:"神戸市道路公社", type:"役務", status:"施工実績", photo:"/assets/photos/sanjin-foam-blur.jpg", desc:"三宮中央通り駐車場の泡消火設備（一斉開放弁）の取替業務を完了。" },
 ];
 
 /* 全国実績サマリー（2025年 年間実績・経審など） */
