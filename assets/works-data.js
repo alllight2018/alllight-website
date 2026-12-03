@@ -79,7 +79,7 @@ window.ALLLIGHT_MAP_DATA = [
   // ▼ 追加分（2026-12 写真・一覧の追加）
   { pref:"石川県", name:"小松（7）照明改修等 電気工事", client:"航空自衛隊（防衛省）", type:"工事", status:"受注・施工中", photo:"/assets/photos/noimage-shomei.svg" },
   { pref:"東京都", name:"照明設備LED化工事（八王子年金事務所）", client:"日本年金機構", type:"工事", status:"受注・施工中", photo:"/assets/photos/noimage-shomei.svg" },
-  { pref:"東京都", name:"朝霞駐屯地 電気設備工事", client:"陸上自衛隊（防衛省）", type:"工事", status:"施工実績", photo:"/assets/photos/noimage-shomei.svg" },
+  { pref:"東京都", name:"朝霞駐屯地 電気設備工事", client:"陸上自衛隊（防衛省）", type:"工事", status:"施工実績", photo:"/assets/photos/asaka-equipment.jpg" },
   { pref:"宮崎県", name:"えびの駐屯地 非常用発電機工事", client:"陸上自衛隊（防衛省）", type:"工事", status:"受注・施工中", photo:"/assets/photos/noimage-general.svg" },
   { pref:"大阪府", name:"八戸ノ里マンション（電気設備）", client:"株式会社松本組", type:"工事", status:"受注・施工中", photo:"/assets/photos/noimage-general.svg", desc:"民間マンション（ファミリー向け100件）の電気設備を施工。" },
   { pref:"大阪府", name:"門真市三ツ島計画（電気設備）", client:"株式会社松本組", type:"工事", status:"受注・施工中", photo:"/assets/photos/noimage-general.svg", desc:"民間マンション（ファミリー向け156件）の電気設備を施工。" },
