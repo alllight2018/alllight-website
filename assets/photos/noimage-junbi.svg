@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="写真準備中">
+  <rect width="800" height="500" fill="#eef3f8"/>
+  <rect x="24" y="24" width="752" height="452" rx="14" fill="none" stroke="#b9c8d6" stroke-width="3" stroke-dasharray="14 10"/>
+  <text x="400" y="235" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="48" font-weight="700" fill="#53616f">写真準備中</text>
+  <text x="400" y="296" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="24" fill="#7b8a99">施工写真は、準備でき次第掲載します</text>
+</svg>
