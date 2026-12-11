@@ -43,6 +43,8 @@ img, video, svg { max-width: 100%; }
 /* 日本語の折り返し：行末に「。」だけ、1〜2字だけ残る孤立行を防ぎ、句読点・閉じ括弧の行頭送りを抑える */
 p, li, dd, figcaption, .lead { text-wrap: pretty; line-break: strict; }
 h1, h2, h3 { text-wrap: balance; line-break: strict; }
+/* 語句のまとまりを行またぎさせない（例：「担当」と「しています。」） */
+.nb { white-space: nowrap; }
 
 /* 見出しはインパクト表示ゴシック（小田島組テイスト）。旧.serif指定も一括でゴシック化 */
 .serif { font-family: "Zen Kaku Gothic New", "Noto Sans JP", sans-serif; font-weight: 900; letter-spacing: .01em; }
