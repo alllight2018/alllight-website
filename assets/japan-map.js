@@ -92,13 +92,10 @@
       showDetail(name, byPref[name]);
     }
 
-    function showDetail(name, items) {
-      var h = '<div class="jm-panel-head"><span class="jm-pin">' + name + '</span>' +
-        '<span class="jm-count">' + items.length + '件の実績</span></div><div class="jm-cards">';
-      items.forEach(function (p) {
-        h += '<article class="jm-card">';
-        h += '<img class="jm-card-photo" src="' + (p.photo || "/assets/photos/noimage-junbi.svg") + '" alt="" loading="lazy" decoding="async" width="92" height="120">';
-        h += '<div class="jm-card-body">' +
+    function cardHtml(p) {
+      return '<article class="jm-card">' +
+        '<img class="jm-card-photo" src="' + (p.photo || "/assets/photos/noimage-junbi.svg") + '" alt="" loading="lazy" decoding="async" width="92" height="120">' +
+        '<div class="jm-card-body">' +
           '<div class="jm-card-tags">' + catBadge(p.type) +
           (p.status ? '<span class="jm-status">' + p.status + '</span>' : '') + '</div>' +
           '<h4 class="jm-card-title">' + p.name + '</h4>' +
@@ -106,10 +103,28 @@
           (p.amount ? '<p class="jm-card-amount">受注規模：<b>' + p.amount + '</b></p>' : '') +
           (p.score ? '<p class="jm-card-score">工事成績評定点：<b>' + p.score + '</b></p>' : '') +
           (p.desc ? '<p class="jm-card-desc">' + p.desc + '</p>' : '') +
-          '</div></article>';
-      });
+        '</div></article>';
+    }
+
+    var SHOW_FIRST = 6;
+    function showDetail(name, items) {
+      var h = '<div class="jm-panel-head"><span class="jm-pin">' + name + '</span>' +
+        '<span class="jm-count">' + items.length + '件の実績</span></div>';
+      h += '<div class="jm-cards">';
+      items.slice(0, SHOW_FIRST).forEach(function (p) { h += cardHtml(p); });
       h += '</div>';
+      if (items.length > SHOW_FIRST) {
+        h += '<div class="jm-more-wrap"><button type="button" class="jm-more">残り' + (items.length - SHOW_FIRST) + '件を表示</button></div>';
+      }
       panel.innerHTML = h;
+      var more = panel.querySelector(".jm-more");
+      if (more) {
+        more.addEventListener("click", function () {
+          var cards = panel.querySelector(".jm-cards");
+          items.slice(SHOW_FIRST).forEach(function (p) { cards.insertAdjacentHTML("beforeend", cardHtml(p)); });
+          more.parentNode.remove();
+        });
+      }
       if (window.matchMedia && window.matchMedia("(max-width:820px)").matches) {
         panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }
