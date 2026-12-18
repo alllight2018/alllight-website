@@ -89,7 +89,7 @@ window.ALLLIGHT_MAP_DATA = [
 
 /* 全国実績サマリー（2025年 年間実績・経審など） */
 window.ALLLIGHT_STATS = {
-  keishin: 859,          // 経営事項審査 総合評定値（P点）
+  keishin: 854,          // 経営事項審査 総合評定値（P点）
   bids: 332,             // 年間入札本数（2025年）
   wins: 26,              // 年間落札件数（2025年）
   prefectures: new Set(window.ALLLIGHT_MAP_DATA.map(function (d) { return d.pref; })).size  // 施工実績エリア（都道府県数・データから自動集計）
