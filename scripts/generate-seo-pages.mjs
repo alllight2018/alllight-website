@@ -57,17 +57,17 @@ const footer = (p) => `
 <footer class="site-footer">
   <div class="wrap" style="padding-block:3.5rem;">
     <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:2rem;">
-      <div><div class="brand" style="color:#fff;"><img class="brand-logo brand-logo-dark" src="/assets/logo-white.svg" alt="株式会社オールライト" width="150" height="23" /><img class="brand-logo brand-logo-light" src="/assets/logo.svg" alt="株式会社オールライト" width="150" height="23" /></div>
+      <div><div class="brand" style="color:#fff;"><img class="brand-logo brand-logo-dark" src="/assets/logo-white.svg" alt="株式会社オールライト" width="150" height="23" loading="lazy" decoding="async" /><img class="brand-logo brand-logo-light" src="/assets/logo.svg" alt="株式会社オールライト" width="150" height="23" loading="lazy" decoding="async" /></div>
         <p style="margin-top:1rem; font-size:.86rem;">公共工事で、まちに光を灯す。<br />官公庁・公共施設の電気設備工事を全国で。</p>
         <div class="footer-social-links" style="display:flex; flex-wrap:wrap; gap:.9rem; margin-top:1rem;"><a href="https://www.instagram.com/alllight2018/" target="_blank" rel="noopener" style="font-size:.86rem; color:#fff; text-decoration:underline;">Instagram</a><a href="https://x.com/ZvllM0ITfo41151" target="_blank" rel="noopener" style="font-size:.86rem; color:#fff; text-decoration:underline;">X（旧Twitter）</a><a href="https://www.youtube.com/@all-light" target="_blank" rel="noopener" style="font-size:.86rem; color:#fff; text-decoration:underline;">YouTube</a></div></div>
-      <div><h4 style="color:#fff; font-weight:700; margin-bottom:.8rem;">サイトマップ</h4>
+      <div><p style="color:#fff; font-weight:700; margin-bottom:.8rem; font-size:1rem;">サイトマップ</p>
         <ul style="list-style:none; display:grid; gap:.5rem; font-size:.9rem;">
           <li><a href="${p || "./"}">トップ</a></li><li><a href="${p}about.html">会社案内</a></li><li><a href="${p}works.html">公共工事実績</a></li>
           <li><a href="${p}service/">施工内容</a></li><li><a href="${p}area/">対応エリア</a></li><li><a href="${p}koukyou-kouji-guide.html">公共工事のキホン</a></li><li><a href="${p}recruit.html">採用情報</a></li><li><a href="${p}hacchusha.html">発注担当者の方へ</a></li>
-          <li><a href="${p}blog/">現場ブログ</a></li><li><a href="${p}contact.html">お問い合わせ</a></li><li><a href="${p}seikyu.html">請求書はこちら</a></li><li><a href="${p}kyoryoku.html">協力会社の皆様へ</a></li></ul></div>
-      <div><h4 style="color:#fff; font-weight:700; margin-bottom:.8rem;">会社情報</h4>
+          <li><a href="${p}blog/">現場ブログ</a></li><li><a href="${p}contact.html">お問い合わせ</a></li><li><a href="${p}seikyu.html">請求書はこちら</a></li><li><a href="${p}kyoryoku.html">協力会社の皆様へ</a></li><li><a href="${p}kyogi.html">協業のご案内</a></li></ul></div>
+      <div><p style="color:#fff; font-weight:700; margin-bottom:.8rem; font-size:1rem;">会社情報</p>
         <p style="font-size:.9rem;">〒652-0823<br />兵庫県神戸市兵庫区東出町2丁目8-8<br />TEL：078-686-7328（代表）<br />info@alllight2018.com</p></div>
-      <div><h4 style="color:#fff; font-weight:700; margin-bottom:.8rem;">許可・登録</h4>
+      <div><p style="color:#fff; font-weight:700; margin-bottom:.8rem; font-size:1rem;">許可・登録</p>
         <div class="footer-license"><span class="fl-head">建設業許可</span><span class="fl-line">電気工事業：兵庫県知事許可（特-5）第117719号</span><span class="fl-line">消防施設工事業：兵庫県知事許可（般-5）第117719号</span></div></div>
     </div>
     <div style="margin-top:2.5rem; padding-top:1.5rem; border-top:1px solid rgba(255,255,255,.12); display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; font-size:.82rem;">
@@ -126,6 +126,16 @@ function worksForArea(area, works) {
 
 /* ===== この地域の主な発注先（どの自治体にも置かれている発注機関の種類） ===== */
 // 具体的な施設名は含めない。施設名は資料をいただいた分だけ追記する。
+function bidBlock(area) {
+  if (!area.bidUrl) return "";
+  return `
+    <div class="card reveal" style="padding:1.2rem 1.6rem; margin-top:1rem;">
+      <p style="font-size:.95rem; margin:0;"><b>入札・契約の情報</b>：<a href="${esc(area.bidUrl)}" target="_blank" rel="noopener" style="font-weight:700;">${esc(area.bidLabel || "入札・契約（公式サイト）")}</a></p>
+      <p class="text-sub" style="margin-top:.5rem; font-size:.85rem;">公告・入札結果などは、市の公式サイトで確認できます（リンク先の掲載内容に基づきます）。</p>
+    </div>
+`;
+}
+
 function renderAreaClients(label, area, p) {
   if (Array.isArray(area.named) && area.named.length) {
     const rows = area.named.map((x) => `<li>▹ <a href="${esc(x.url)}" target="_blank" rel="noopener" style="font-weight:700;">${esc(x.name)}</a></li>`).join("\n        ");
@@ -137,7 +147,7 @@ function renderAreaClients(label, area, p) {
       </ul>
       <p class="text-sub" style="margin-top:.9rem; font-size:.85rem;">施設名は、各自治体・県の公式サイトに掲載されているものです（リンク先で確認できます）。</p>
     </div>
-`;
+${bidBlock(area)}`;
   }
   const items = area.isPrefecture
     ? ["県庁・県の出先機関", "県教育委員会（県立の学校）", "県の上下水道・公営住宅 など"]
@@ -150,7 +160,7 @@ function renderAreaClients(label, area, p) {
       </ul>
       <p class="text-sub" style="margin-top:.9rem; font-size:.85rem;">公共施設の電気設備（受変電・照明・非常用電源・火災報知など）の工事を、${esc(label)}で手がけています。</p>
     </div>
-`;
+${bidBlock(area)}`;
 }
 
 function renderAreaWorks(label, list, p) {

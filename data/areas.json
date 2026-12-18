@@ -44,7 +44,9 @@
           "name": "神戸市消防局",
           "url": "https://www.city.kobe.lg.jp/a21572/bosai/shobo/outline/organization/syosyo.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
+      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
     },
     {
       "slug": "kobe-hyogoku",
@@ -77,7 +79,9 @@
           "name": "兵庫区文化センター",
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
+      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
     },
     {
       "slug": "kobe-chuoku",
@@ -110,7 +114,9 @@
           "name": "中央区文化センター",
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
+      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
     },
     {
       "slug": "kobe-nadaku",
@@ -143,7 +149,9 @@
           "name": "灘区民ホールマリーホール",
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
+      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
     },
     {
       "slug": "kobe-higashinadaku",
@@ -176,7 +184,9 @@
           "name": "東灘区文化センターうはらホール",
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
+      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
     },
     {
       "slug": "kobe-nagataku",
@@ -209,7 +219,9 @@
           "name": "長田区文化センター",
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
+      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
     },
     {
       "slug": "kobe-sumaku",
@@ -242,7 +254,9 @@
           "name": "須磨区文化センター",
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
+      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
     },
     {
       "slug": "kobe-tarumiku",
@@ -275,7 +289,9 @@
           "name": "垂水区文化センターレバンテホール",
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
+      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
     },
     {
       "slug": "kobe-kitaku",
@@ -308,7 +324,9 @@
           "name": "北区文化センターすずらんホール",
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
+      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
     },
     {
       "slug": "kobe-nishiku",
@@ -341,7 +359,9 @@
           "name": "西区文化センターなでしこホール",
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
+      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
     },
     {
       "slug": "akashi",
@@ -373,7 +393,9 @@
           "name": "明石市立総合福祉センター",
           "url": "https://www.city.akashi.lg.jp/shisetsu/iryo/fukushi/index.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.akashi.lg.jp/shise/nyusatsu/index.html",
+      "bidLabel": "明石市 入札情報（公式サイト）"
     },
     {
       "slug": "himeji",
@@ -401,7 +423,9 @@
           "name": "姫路市農業振興センター",
           "url": "https://www.city.himeji.lg.jp/shisei/category/5-8-0-0-0-0-0-0-0-0.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.himeji.lg.jp/sangyo/category/4-3-2-0-0-0-0-0-0-0.html",
+      "bidLabel": "姫路市 入札・契約関連情報（公式サイト）"
     },
     {
       "slug": "nishinomiya",
@@ -465,7 +489,9 @@
           "name": "保健福祉センター",
           "url": "https://www.city.amagasaki.hyogo.jp/map/index.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.amagasaki.hyogo.jp/sangyo/nyusatu/index.html",
+      "bidLabel": "尼崎市 入札・契約（公式サイト）"
     },
     {
       "slug": "kakogawa",
@@ -529,7 +555,9 @@
           "name": "中央公民館",
           "url": "https://www.city.takarazuka.hyogo.jp/1060678/1060692/1002354.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.takarazuka.hyogo.jp/1060684/1060713/keiyaku/index.html",
+      "bidLabel": "宝塚市 契約・入札（公式サイト）"
     },
     {
       "slug": "itami",
@@ -561,7 +589,9 @@
           "name": "伊丹市消防局",
           "url": "https://www.city.itami.lg.jp/SOSIKI/FIREDEPT/index.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.itami.lg.jp/SOSIKI/SOMU/KEIYAKU/KEIYAKU/index.html",
+      "bidLabel": "伊丹市 契約関係（公式サイト）"
     },
     {
       "slug": "ashiya",
@@ -593,7 +623,9 @@
           "name": "上宮川文化センター",
           "url": "https://www.city.ashiya.lg.jp/shisetsu/index.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.ashiya.lg.jp/keiyaku/nyuusatsu.html",
+      "bidLabel": "芦屋市 入札・契約（公式サイト）"
     },
     {
       "slug": "kawanishi",
@@ -625,7 +657,9 @@
           "name": "市民温水プール",
           "url": "https://www.city.kawanishi.hyogo.jp/shisetsu/index.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.kawanishi.hyogo.jp/business/nyusatsu/index.html",
+      "bidLabel": "川西市 入札・契約（公式サイト）"
     },
     {
       "slug": "sanda",
@@ -657,7 +691,9 @@
           "name": "有馬富士自然学習センター",
           "url": "https://www.city.sanda.lg.jp/shisei_joho/1/33768.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.sanda.lg.jp/soshiki/11/gyomu/nyusatsu_keiyaku/6/8/13430.html",
+      "bidLabel": "三田市 入札等参加資格の申請について（公式サイト）"
     },
     {
       "slug": "takasago",
@@ -717,7 +753,9 @@
           "name": "アクアホール",
           "url": "https://www.city.tatsuno.lg.jp/event_recruitment/8887.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.tatsuno.lg.jp/shigoto-sangyo/nyusatsu-bosyuu/2/index.html",
+      "bidLabel": "たつの市 入札情報（公式サイト）"
     },
     {
       "slug": "sumoto",
@@ -745,7 +783,9 @@
           "name": "洲本給食センター",
           "url": "https://www.city.sumoto.lg.jp/soshiki/33/39419.html"
         }
-      ]
+      ],
+      "bidUrl": "https://www.city.sumoto.lg.jp/soshiki/3/5138.html",
+      "bidLabel": "洲本市 入札・契約情報（公式サイト）"
     },
     {
       "slug": "awaji",
