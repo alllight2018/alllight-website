@@ -8,7 +8,7 @@
     "build:instagram": "node scripts/fetch-instagram.mjs",
     "build:seo": "node scripts/generate-seo-pages.mjs",
     "build:blog": "node scripts/generate-blog.mjs",
-    "build": "node scripts/fetch-instagram.mjs && node scripts/generate-seo-pages.mjs && node scripts/generate-blog.mjs"
+    "build": "node scripts/fetch-instagram.mjs && node scripts/generate-seo-pages.mjs && node scripts/generate-blog.mjs && node scripts/generate-static-works.mjs"
   },
   "engines": {
     "node": ">=18"
