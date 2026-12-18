@@ -12,9 +12,9 @@ window.ALLLIGHT_MAP_DATA = [
   { pref:"兵庫県", areas:["ashiya"], name:"本庁舎北館・南館 自動火災報知設備更新工事", client:"芦屋市", type:"工事", status:"受注・施工中", photo:"/assets/photos/noimage-junbi.svg" },
   { pref:"兵庫県", areas:["kobe","kobe-chuoku"], name:"ポートアイランド地区他 ヤード照明LED化工事", client:"神戸市", type:"工事", status:"受注・施工中", photo:"/assets/photos/port-island-tower-after-blur.jpg" },
   { pref:"兵庫県", areas:["amagasaki"], name:"法務省関係施設 庁舎棟 照明設備LED化改修工事", client:"法務省関係施設", type:"工事", status:"受注・施工中", photo:"/assets/photos/led-materials-blur.jpg" },
-  { pref:"兵庫県", areas:["kobe","kobe-chuoku"], name:"神戸駅南駐車場 泡消火設備整備業務", client:"神戸市", type:"役務", status:"受注・施工中", photo:"/assets/photos/kobe-station-south-awa-valve.jpg" },
+  { pref:"兵庫県", areas:["kobe","kobe-chuoku"], name:"神戸駅南駐車場 泡消火設備整備業務", client:"神戸市", type:"役務", status:"受注・施工中", shot:"撮影：2026年11月（兵庫県神戸市中央区）", photo:"/assets/photos/kobe-station-south-awa-valve.jpg" },
   { pref:"兵庫県", areas:["kobe","kobe-higashinadaku"], name:"東クリーンセンター 煙突（高さ100m）航空障害灯 更新工事", client:"神戸市", type:"工事", status:"施工実績", photo:"/assets/photos/work-koushougai.jpg", desc:"高さ100mの煙突頂部で航空障害灯を更新。高所・特殊環境での電気工事にも対応します。" },
-  { pref:"兵庫県", areas:["hyogo"], name:"非常用発電設備 更新工事", client:"兵庫県住宅供給公社", type:"工事", status:"施工実績", score:"78点", photo:"/assets/photos/housing-generator-privacy.jpg", desc:"停電時に人命と設備を守る非常用発電設備の更新。防災設備にも強み。" },
+  { pref:"兵庫県", areas:["hyogo"], name:"非常用発電設備 更新工事", client:"兵庫県住宅供給公社", type:"工事", status:"施工実績", score:"78点", shot:"撮影：2026年5月（兵庫県）", photo:"/assets/photos/housing-generator-privacy.jpg", desc:"停電時に人命と設備を守る非常用発電設備の更新。防災設備にも強み。" },
   { pref:"兵庫県", areas:["kobe","kobe-chuoku"], name:"神戸市立青少年科学館 非常用発電機更新工事", client:"神戸市", type:"工事", status:"施工実績", photo:"/assets/photos/work-seishonen-generator-blur.jpg", desc:"公共施設の非常用発電機（発電設備）をクレーンで搬入・更新。停電・災害時に施設機能を守る防災の要となる設備工事。" },
   { pref:"兵庫県", areas:["kobe","kobe-higashinadaku"], name:"東灘処理場 管理本館 照明設備更新工事", client:"神戸市", type:"工事", status:"施工実績", photo:"/assets/photos/work-higashinada-shomei.jpg", desc:"下水処理場・管理本館（事務室・中央監視室ほか）の照明設備をLED化更新。省エネと維持管理コスト削減に貢献。" },
   { pref:"兵庫県", areas:["kobe","kobe-tarumiku"], name:"垂水駅前立体駐輪場 消防設備工事", client:"神戸市", type:"工事", status:"施工実績", photo:"/assets/photos/work-tarumi-shobo-blur.jpg", desc:"公共駐輪場の消防設備（消火栓・自動火災報知設備ほか）を施工。消防検査にも立会い、防災設備の安全を確保。" },
@@ -57,7 +57,7 @@ window.ALLLIGHT_MAP_DATA = [
   { pref:"大阪府", name:"大阪港安治川突堤南岸壁 電気設備工事", client:"第五管区海上保安本部", type:"工事", status:"受注・施工中", photo:"/assets/photos/noimage-junbi.svg" },
 
   // ▼ 三重県
-  { pref:"三重県", name:"上野税務署 照明改修工事", client:"名古屋国税局", type:"工事", status:"受注・施工中", photo:"/assets/photos/ueno-tax-office-light.jpg" },
+  { pref:"三重県", name:"上野税務署 照明改修工事", client:"名古屋国税局", type:"工事", status:"受注・施工中", shot:"撮影：2026年9月（三重県）", photo:"/assets/photos/ueno-tax-office-light.jpg" },
 
   // ▼ 愛知県（防衛省）
   { pref:"愛知県", name:"春日井駐屯地 駐屯地内 電源改修工事", client:"陸上自衛隊（防衛省）", type:"工事", status:"施工実績", photo:"/assets/photos/work-kasugai-genden-blur.jpg", desc:"愛知県・陸上自衛隊 春日井駐屯地の駐屯地内 電源改修工事。外壁のレントゲン探査から丁寧に施工。中部エリアの防衛省施設にも対応します。" },

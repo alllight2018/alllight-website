@@ -100,6 +100,7 @@
           (p.status ? '<span class="jm-status">' + p.status + '</span>' : '') + '</div>' +
           '<h4 class="jm-card-title">' + p.name + '</h4>' +
           '<p class="jm-card-client">発注：' + (p.client || "―") + '</p>' +
+          (p.shot ? '<p class="jm-card-shot" style="font-size:.78rem; color:var(--sub); margin:.2rem 0 0;">' + p.shot + '</p>' : '') +
           (p.amount ? '<p class="jm-card-amount">受注規模：<b>' + p.amount + '</b></p>' : '') +
           (p.score ? '<p class="jm-card-score">工事成績評定点：<b>' + p.score + '</b></p>' : '') +
           (p.desc ? '<p class="jm-card-desc">' + p.desc + '</p>' : '') +
