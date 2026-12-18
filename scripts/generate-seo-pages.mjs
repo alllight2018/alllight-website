@@ -527,8 +527,8 @@ ${footer(p)}
 function renderServiceHub(services) {
   const p = "../";
   const url = `${SITE_ORIGIN}/service/`;
-  const title = "施工内容（電気設備工事の工種）｜株式会社オールライト｜神戸・兵庫";
-  const desc = "株式会社オールライトの施工内容一覧。電気設備工事・受変電（キュービクル）・LED照明改修・内線幹線・防災防犯弱電・空調設備まで、公共工事に対応する工種をご紹介します。";
+  const title = "電気工事の施工内容｜神戸・兵庫の電気工事会社｜株式会社オールライト";
+  const desc = "神戸・兵庫の電気工事会社、株式会社オールライトの電気工事の施工内容一覧。電気設備工事・受変電（キュービクル）・LED照明改修・内線幹線・防災防犯弱電・空調設備まで、公共工事に対応する工種をご紹介します。";
   return `${head({ title, desc, canonical: url, ogimg: "/assets/photos/work-cubicle.jpg" })}
 <link rel="stylesheet" href="${p}assets/site.css" />
 <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "トップ", item: `${SITE_ORIGIN}/` }, { "@type": "ListItem", position: 2, name: "施工内容", item: `${SITE_ORIGIN}/service/` }]})}</script>
@@ -540,7 +540,7 @@ ${header(p, "service")}
   <div class="hero-overlay"></div>
   <div class="wrap" style="position:relative; padding-block:2.6rem;">
     <p class="eyebrow">施工内容</p>
-    <h1 class="serif" style="font-weight:900; font-size:clamp(1.7rem,5vw,2.6rem); margin-top:.4rem;">施工内容</h1>
+    <h1 class="serif" style="font-weight:900; font-size:clamp(1.7rem,5vw,2.6rem); margin-top:.4rem;">電気工事の施工内容</h1>
     <p style="color:rgba(255,255,255,.85); margin-top:.5rem;">公共工事に対応する、電気設備の工種一覧。</p>
   </div>
 </section>
