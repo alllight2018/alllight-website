@@ -196,8 +196,8 @@ function renderAreaPage(area, allAreas, services = [], works = []) {
   const url = `${SITE_ORIGIN}/area/${area.slug}.html`;
   const label = labelOf(area);
   const kw = `${area.name} 電気工事`;
-  const title = `${label}の電気工事・公共工事なら株式会社オールライト｜電気設備工事・施工管理`;
-  const desc = `${label}で電気工事・公共工事の電気設備工事をお探しなら株式会社オールライトへ。${area.context} 受変電・内線・LED照明改修・施工管理まで自社一気通貫で対応。工事成績評定点でも高評価。無料お見積り・採用相談も受付中。`;
+  const title = area.isPrefecture ? `${area.name}の電気工事会社｜公共工事の電気設備工事・株式会社オールライト` : `${label}の電気工事・公共工事なら株式会社オールライト｜電気設備工事・施工管理`;
+  const desc = `${area.isPrefecture ? `${area.name}の電気工事会社、株式会社オールライトです。` : ""}${label}で電気工事・公共工事の電気設備工事をお探しなら株式会社オールライトへ。${area.context} 受変電・内線・LED照明改修・施工管理まで自社一気通貫で対応。工事成績評定点でも高評価。無料お見積り・採用相談も受付中。`;
   const ogimg = "/assets/photos/building-night.jpg";
 
   const faqs = [
