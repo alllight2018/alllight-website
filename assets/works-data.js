@@ -30,7 +30,7 @@ window.ALLLIGHT_MAP_DATA = [
   { pref:"兵庫県", areas:["ashiya"], name:"廃棄物用パイプライン施設 ブロワ起動盤更新工事", client:"芦屋市", type:"工事", status:"施工実績", photo:"/assets/photos/pipeline-panel-blur.jpg", desc:"ごみ収集パイプライン施設のブロワ起動盤（大型動力盤）を更新。プラント動力設備の実績。" },
   { pref:"兵庫県", areas:["kobe","kobe-tarumiku"], name:"舞子駅前 分電盤改修工事", client:"神戸市建設局", type:"工事", status:"施工実績", photo:"/assets/photos/maiko-bunden-blur.jpg", desc:"駅前の分電盤を改修。道路・公共インフラの電気設備を安全に更新。" },
   { pref:"兵庫県", areas:["kobe","kobe-chuoku"], name:"中央幹線 ライトアップ工事", client:"神戸市", type:"工事", status:"施工実績", photo:"/assets/photos/work-chuokansen-lightup-blur.jpg", desc:"三宮・中央幹線の街路樹ライトアップ照明を施工。まちを彩る景観照明も手がけます。" },
-  { pref:"兵庫県", areas:["kobe"], name:"大池アンダーパス 遮断器補修工事", client:"神戸市建設局", type:"工事", status:"施工実績", photo:"/assets/photos/work-oike-underpass-blur.jpg", desc:"アンダーパス（道路）の冠水対策・遮断器を補修し動作試験まで実施。道路防災の電気設備。" },
+  { pref:"兵庫県", areas:["kobe"], name:"大池アンダーパス 遮断器補修工事", client:"神戸市建設局", type:"工事", status:"施工実績", press:"神戸新聞の記事「冠水対策に『エアー遮断機』」で紹介されました", photo:"/assets/photos/work-oike-underpass-blur.jpg", desc:"アンダーパス（道路）の冠水対策・遮断器を補修し動作試験まで実施。道路防災の電気設備。" },
 
   // ▼ 石川県（防衛省・航空自衛隊）
   { pref:"石川県", name:"小松基地 高圧ケーブル等更新工事（CET38 約3km）", client:"航空自衛隊（防衛省）", type:"工事", status:"施工実績", amount:"約3,670万円", photo:"/assets/photos/work-cable-komatsu.jpg", desc:"防衛省・航空自衛隊小松基地。高圧ケーブル(CET38)を約3km更新。高圧工事を得意としています。" },
