@@ -131,7 +131,7 @@ function bidBlock(area) {
   return `
     <div class="card reveal" style="padding:1.2rem 1.6rem; margin-top:1rem;">
       <p style="font-size:.95rem; margin:0;"><b>入札・契約の情報</b>：<a href="${esc(area.bidUrl)}" target="_blank" rel="noopener" style="font-weight:700;">${esc(area.bidLabel || "入札・契約（公式サイト）")}</a></p>
-      <p class="text-sub" style="margin-top:.5rem; font-size:.85rem;">公告・入札結果などは、市の公式サイトで確認できます（リンク先の掲載内容に基づきます）。</p>
+      <p class="text-sub" style="margin-top:.5rem; font-size:.85rem;">公告・入札の情報は、リンク先の公式サイトで確認できます。</p>
     </div>
 `;
 }
