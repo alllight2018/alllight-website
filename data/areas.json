@@ -419,6 +419,20 @@
       "detail": [
         "西宮市は甲子園球場で知られる阪神間の文教住宅都市で、兵庫県内で有数の人口を抱える中核市です。学校・公共施設・市民利用施設が数多く、老朽化した照明のLED化や空調・受変電の省エネ改修といった、環境性能を高める工事の需要が高いエリアです。",
         "本社のある神戸市兵庫区から阪神間へアクセスしやすい立地を活かし、西宮市の学校・公共施設のLED照明・省エネ改修や受変電更新に対応します。省エネと安全を両立する提案から施工管理・書類作成までを自社で一貫してお引き受けします。"
+      ],
+      "named": [
+        {
+          "name": "西宮市立中央図書館",
+          "url": "https://www.nishi.or.jp/soshiki/00750017/0093001735/009500173540/index.html"
+        },
+        {
+          "name": "中央体育館分館",
+          "url": "https://www.nishi.or.jp/access/sports/taiikukan/bunkan.html"
+        },
+        {
+          "name": "西宮市の公民館（23館）",
+          "url": "https://www.nishi.or.jp/access/kominkan/kominkan-list.html"
+        }
       ]
     },
     {
@@ -469,6 +483,20 @@
       "detail": [
         "加古川市は東播磨地域の中核を担う都市で、ため池が多い温暖な平野に市街地が広がっています。市立学校や公共施設の数が多く、老朽化した設備の改修や照明のLED化・省エネ化が着実に進んでいるエリアです。住宅地と工業地が混在する市域が特徴です。",
         "神戸市兵庫区の本社から国道2号・山陽道で結ばれた東播磨へ、加古川市の学校・公共施設の電気設備更新や照明改修に対応します。積算から施工管理、完成書類までを自社で一貫し、複数施設にまたがる改修でも計画的に工程を管理します。"
+      ],
+      "named": [
+        {
+          "name": "中央図書館",
+          "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/chuotoshokan/index.html"
+        },
+        {
+          "name": "いいな スポーツアリーナ（加古川市立日岡山体育館）",
+          "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/shiminbu/wellnesssuishinka/sports_facilities/1416288113890.html"
+        },
+        {
+          "name": "加古川市立公民館",
+          "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/shakaikyoiku_supotsushinkoka/kakogawashiritukouminnkannnituite/37378.html"
+        }
       ]
     },
     {
@@ -647,6 +675,16 @@
       "detail": [
         "高砂市は播磨臨海工業地帯に位置する工業都市で、加古川の西側に市街地と工場地帯が広がっています。臨海部の工場・事業所と、市立学校・公共施設が混在し、工場の受変電・動力設備の更新と公共施設の電気設備工事の双方に需要があるエリアです。",
         "本社のある神戸市兵庫区から国道2号・山陽道で結ばれた播磨臨海へ、高砂市の工場・公共施設のキュービクル更新や動力設備、照明改修に対応します。夜間・停電作業を伴う受変電工事も、施工管理を含めた自社体制でお引き受けします。"
+      ],
+      "named": [
+        {
+          "name": "高砂市立図書館",
+          "url": "https://www.city.takasago.lg.jp/soshikikarasagasu/shogaigakushuka/1/2511.html"
+        },
+        {
+          "name": "高砂市総合運動公園（総合体育館）",
+          "url": "https://www.city.takasago.lg.jp/soshikikarasagasu/sportssuishinka/supo-tusisetu/2163.html"
+        }
       ]
     },
     {
