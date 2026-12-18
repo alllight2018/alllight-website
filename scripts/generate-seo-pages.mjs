@@ -124,6 +124,23 @@ function worksForArea(area, works) {
   return hit.map((w, i) => ({ w, i })).sort((a, b) => rank(a.w) - rank(b.w) || a.i - b.i).map((x) => x.w);
 }
 
+/* ===== この地域の主な発注先（どの自治体にも置かれている発注機関の種類） ===== */
+// 具体的な施設名は含めない。施設名は資料をいただいた分だけ追記する。
+function renderAreaClients(label, area, p) {
+  const items = area.isPrefecture
+    ? ["県庁・県の出先機関", "県教育委員会（県立の学校）", "県の上下水道・公営住宅 など"]
+    : ["市役所・区役所", "教育委員会（小中学校）", "消防本部・消防署", "上下水道局", "公営住宅 など"];
+  return `
+    <h2 class="serif reveal" style="font-weight:700; font-size:1.4rem; margin:2.4rem 0 1rem;">${esc(label)}の主な発注先</h2>
+    <div class="card reveal" style="padding:1.4rem 1.6rem;">
+      <ul style="list-style:none; display:grid; gap:.5rem; font-size:.95rem;">
+        ${items.map((x) => `<li>▹ ${esc(x)}</li>`).join("\n        ")}
+      </ul>
+      <p class="text-sub" style="margin-top:.9rem; font-size:.85rem;">公共施設の電気設備（受変電・照明・非常用電源・火災報知など）の工事を、${esc(label)}で手がけています。</p>
+    </div>
+`;
+}
+
 function renderAreaWorks(label, list, p) {
   if (!list.length) return "";
   const MAX = 6;
@@ -235,6 +252,7 @@ ${area.detail && area.detail.length ? `
     </div>
 ` : ""}
 ${renderAreaWorks(label, areaWorks, p)}
+${renderAreaClients(label, area, p)}
     <h2 class="serif reveal" style="font-weight:700; font-size:1.4rem; margin:2.4rem 0 1rem;">${esc(label)}で対応できる主な施設・工事</h2>
     <div class="reveal" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:.8rem;">
       ${area.facilities.map((f) => `<div class="card" style="padding:1rem 1.2rem;"><b>▹ ${esc(f)}</b></div>`).join("\n      ")}
