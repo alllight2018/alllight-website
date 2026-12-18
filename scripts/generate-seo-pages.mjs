@@ -64,7 +64,7 @@ const footer = (p) => `
         <ul style="list-style:none; display:grid; gap:.5rem; font-size:.9rem;">
           <li><a href="${p || "./"}">トップ</a></li><li><a href="${p}about.html">会社案内</a></li><li><a href="${p}works.html">公共工事実績</a></li>
           <li><a href="${p}service/">施工内容</a></li><li><a href="${p}area/">対応エリア</a></li><li><a href="${p}koukyou-kouji-guide.html">公共工事のキホン</a></li><li><a href="${p}recruit.html">採用情報</a></li><li><a href="${p}hacchusha.html">発注担当者の方へ</a></li>
-          <li><a href="${p}blog/">現場ブログ</a></li><li><a href="${p}contact.html">お問い合わせ</a></li><li><a href="${p}seikyu.html">請求書はこちら</a></li></ul></div>
+          <li><a href="${p}blog/">現場ブログ</a></li><li><a href="${p}contact.html">お問い合わせ</a></li><li><a href="${p}seikyu.html">請求書はこちら</a></li><li><a href="${p}kyoryoku.html">協力会社の皆様へ</a></li></ul></div>
       <div><h4 style="color:#fff; font-weight:700; margin-bottom:.8rem;">会社情報</h4>
         <p style="font-size:.9rem;">〒652-0823<br />兵庫県神戸市兵庫区東出町2丁目8-8<br />TEL：078-686-7328（代表）<br />info@alllight2018.com</p></div>
       <div><h4 style="color:#fff; font-weight:700; margin-bottom:.8rem;">許可・登録</h4>
