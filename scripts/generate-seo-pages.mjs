@@ -127,6 +127,18 @@ function worksForArea(area, works) {
 /* ===== この地域の主な発注先（どの自治体にも置かれている発注機関の種類） ===== */
 // 具体的な施設名は含めない。施設名は資料をいただいた分だけ追記する。
 function renderAreaClients(label, area, p) {
+  if (Array.isArray(area.named) && area.named.length) {
+    const rows = area.named.map((x) => `<li>▹ <a href="${esc(x.url)}" target="_blank" rel="noopener" style="font-weight:700;">${esc(x.name)}</a></li>`).join("\n        ");
+    return `
+    <h2 class="serif reveal" style="font-weight:700; font-size:1.4rem; margin:2.4rem 0 1rem;">${esc(label)}の主な公共施設・発注先</h2>
+    <div class="card reveal" style="padding:1.4rem 1.6rem;">
+      <ul style="list-style:none; display:grid; gap:.5rem; font-size:.95rem;">
+        ${rows}
+      </ul>
+      <p class="text-sub" style="margin-top:.9rem; font-size:.85rem;">施設名は、各自治体・県の公式サイトに掲載されているものです（リンク先で確認できます）。</p>
+    </div>
+`;
+  }
   const items = area.isPrefecture
     ? ["県庁・県の出先機関", "県教育委員会（県立の学校）", "県の上下水道・公営住宅 など"]
     : ["市役所・区役所", "教育委員会（小中学校）", "消防本部・消防署", "上下水道局", "公営住宅 など"];
