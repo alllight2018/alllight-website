@@ -127,10 +127,12 @@ function worksForArea(area, works) {
 /* ===== この地域の主な発注先（どの自治体にも置かれている発注機関の種類） ===== */
 // 具体的な施設名は含めない。施設名は資料をいただいた分だけ追記する。
 function bidBlock(area) {
-  if (!area.bidUrl) return "";
+  const list = Array.isArray(area.bids) && area.bids.length ? area.bids : (area.bidUrl ? [{ url: area.bidUrl, label: area.bidLabel || "入札・契約（公式サイト）" }] : []);
+  if (!list.length) return "";
+  const rows = list.map((b) => `<p style="font-size:.95rem; margin:.3rem 0 0;"><b>入札・契約の情報</b>：<a href="${esc(b.url)}" target="_blank" rel="noopener" style="font-weight:700;">${esc(b.label)}</a></p>`).join("\n      ");
   return `
     <div class="card reveal" style="padding:1.2rem 1.6rem; margin-top:1rem;">
-      <p style="font-size:.95rem; margin:0;"><b>入札・契約の情報</b>：<a href="${esc(area.bidUrl)}" target="_blank" rel="noopener" style="font-weight:700;">${esc(area.bidLabel || "入札・契約（公式サイト）")}</a></p>
+      ${rows}
       <p class="text-sub" style="margin-top:.5rem; font-size:.85rem;">公告・入札の情報は、リンク先の公式サイトで確認できます。</p>
     </div>
 `;

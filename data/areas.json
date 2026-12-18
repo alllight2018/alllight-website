@@ -45,8 +45,16 @@
           "url": "https://www.city.kobe.lg.jp/a21572/bosai/shobo/outline/organization/syosyo.html"
         }
       ],
-      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
-      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
+      "bids": [
+        {
+          "url": "https://www.city.kobe.lg.jp/3/0075.html",
+          "label": "神戸市 入札・事業者募集（公式サイト）"
+        },
+        {
+          "url": "https://www.kkj.go.jp/s/",
+          "label": "官公需情報ポータルサイト（国の機関などの入札・契約情報・公式）"
+        }
+      ]
     },
     {
       "slug": "kobe-hyogoku",
@@ -80,8 +88,12 @@
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
       ],
-      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
-      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
+      "bids": [
+        {
+          "url": "https://www.city.kobe.lg.jp/3/0075.html",
+          "label": "神戸市 入札・事業者募集（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "kobe-chuoku",
@@ -115,8 +127,12 @@
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
       ],
-      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
-      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
+      "bids": [
+        {
+          "url": "https://www.city.kobe.lg.jp/3/0075.html",
+          "label": "神戸市 入札・事業者募集（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "kobe-nadaku",
@@ -150,8 +166,16 @@
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
       ],
-      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
-      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
+      "bids": [
+        {
+          "url": "https://www.city.kobe.lg.jp/3/0075.html",
+          "label": "神戸市 入札・事業者募集（公式サイト）"
+        },
+        {
+          "url": "https://www.kkj.go.jp/s/",
+          "label": "官公需情報ポータルサイト（国の機関などの入札・契約情報・公式）"
+        }
+      ]
     },
     {
       "slug": "kobe-higashinadaku",
@@ -185,8 +209,12 @@
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
       ],
-      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
-      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
+      "bids": [
+        {
+          "url": "https://www.city.kobe.lg.jp/3/0075.html",
+          "label": "神戸市 入札・事業者募集（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "kobe-nagataku",
@@ -220,8 +248,12 @@
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
       ],
-      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
-      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
+      "bids": [
+        {
+          "url": "https://www.city.kobe.lg.jp/3/0075.html",
+          "label": "神戸市 入札・事業者募集（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "kobe-sumaku",
@@ -255,8 +287,12 @@
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
       ],
-      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
-      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
+      "bids": [
+        {
+          "url": "https://www.city.kobe.lg.jp/3/0075.html",
+          "label": "神戸市 入札・事業者募集（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "kobe-tarumiku",
@@ -290,8 +326,12 @@
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
       ],
-      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
-      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
+      "bids": [
+        {
+          "url": "https://www.city.kobe.lg.jp/3/0075.html",
+          "label": "神戸市 入札・事業者募集（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "kobe-kitaku",
@@ -325,8 +365,12 @@
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
       ],
-      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
-      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
+      "bids": [
+        {
+          "url": "https://www.city.kobe.lg.jp/3/0075.html",
+          "label": "神戸市 入札・事業者募集（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "kobe-nishiku",
@@ -360,8 +404,16 @@
           "url": "https://www.city.kobe.lg.jp/a36708/bunka_center.html"
         }
       ],
-      "bidUrl": "https://www.city.kobe.lg.jp/3/0075.html",
-      "bidLabel": "神戸市 入札・事業者募集（公式サイト）"
+      "bids": [
+        {
+          "url": "https://www.city.kobe.lg.jp/3/0075.html",
+          "label": "神戸市 入札・事業者募集（公式サイト）"
+        },
+        {
+          "url": "https://www.kkj.go.jp/s/",
+          "label": "官公需情報ポータルサイト（国の機関などの入札・契約情報・公式）"
+        }
+      ]
     },
     {
       "slug": "akashi",
@@ -394,8 +446,12 @@
           "url": "https://www.city.akashi.lg.jp/shisetsu/iryo/fukushi/index.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "himeji",
@@ -424,8 +480,12 @@
           "url": "https://www.city.himeji.lg.jp/shisei/category/5-8-0-0-0-0-0-0-0-0.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "nishinomiya",
@@ -458,8 +518,12 @@
           "url": "https://www.nishi.or.jp/access/kominkan/kominkan-list.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "amagasaki",
@@ -492,8 +556,16 @@
           "url": "https://www.city.amagasaki.hyogo.jp/map/index.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        },
+        {
+          "url": "https://www.kkj.go.jp/s/",
+          "label": "官公需情報ポータルサイト（国の機関などの入札・契約情報・公式）"
+        }
+      ]
     },
     {
       "slug": "kakogawa",
@@ -526,8 +598,12 @@
           "url": "https://www.city.kakogawa.lg.jp/soshikikarasagasu/kyouiku/kakuka/kyoikushidobu/shakaikyoiku_supotsushinkoka/kakogawashiritukouminnkannnituite/37378.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "takarazuka",
@@ -560,8 +636,12 @@
           "url": "https://www.city.takarazuka.hyogo.jp/1060678/1060692/1002354.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "itami",
@@ -594,8 +674,16 @@
           "url": "https://www.city.itami.lg.jp/SOSIKI/FIREDEPT/index.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        },
+        {
+          "url": "https://www.kkj.go.jp/s/",
+          "label": "官公需情報ポータルサイト（国の機関などの入札・契約情報・公式）"
+        }
+      ]
     },
     {
       "slug": "ashiya",
@@ -628,8 +716,12 @@
           "url": "https://www.city.ashiya.lg.jp/shisetsu/index.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "kawanishi",
@@ -662,8 +754,12 @@
           "url": "https://www.city.kawanishi.hyogo.jp/shisetsu/index.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "sanda",
@@ -696,8 +792,12 @@
           "url": "https://www.city.sanda.lg.jp/shisei_joho/1/33768.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "takasago",
@@ -726,8 +826,12 @@
           "url": "https://www.city.takasago.lg.jp/soshikikarasagasu/sportssuishinka/supo-tusisetu/2163.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "tatsuno",
@@ -760,8 +864,12 @@
           "url": "https://www.city.tatsuno.lg.jp/event_recruitment/8887.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "sumoto",
@@ -790,8 +898,12 @@
           "url": "https://www.city.sumoto.lg.jp/soshiki/33/39419.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "awaji",
@@ -824,8 +936,12 @@
           "url": "https://www.city.awaji.lg.jp/soshiki/koushitsu/koukyoushisetsu.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        }
+      ]
     },
     {
       "slug": "hyogo",
@@ -859,8 +975,16 @@
           "url": "https://web.pref.hyogo.lg.jp/area/kobe/index.html"
         }
       ],
-      "bidUrl": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
-      "bidLabel": "兵庫県の電子入札（公共工事）（公式サイト）"
+      "bids": [
+        {
+          "url": "https://web.pref.hyogo.lg.jp/kk26/pa12_000000007.html",
+          "label": "兵庫県の電子入札（公共工事）（公式サイト）"
+        },
+        {
+          "url": "https://www.kkj.go.jp/s/",
+          "label": "官公需情報ポータルサイト（国の機関などの入札・契約情報・公式）"
+        }
+      ]
     }
   ]
 }
