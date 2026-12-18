@@ -49,7 +49,7 @@ const header = (p, current) => `
 <nav id="mmenu" class="mobile-menu" aria-label="モバイルメニュー">
   <button class="menu-close" aria-label="メニューを閉じる">&times;</button>
   <a href="${p || "./"}">トップ</a><a href="${p}about.html">会社案内</a><a href="${p}works.html">公共工事実績</a>
-  <a href="${p}service/">施工内容</a><a href="${p}area/">対応エリア</a><a href="${p}recruit.html">採用情報</a><a href="${p}blog/">現場ブログ</a>
+  <a href="${p}service/">施工内容</a><a href="${p}area/">対応エリア</a><a href="${p}recruit.html">採用情報</a><a href="${p}blog/">現場ブログ</a><a href="${p}seikyu.html">請求書はこちら</a>
   <a href="https://www.youtube.com/@all-light" target="_blank" rel="noopener" class="nav-youtube">YouTube</a><a href="${p}contact.html" class="btn btn-amber">お問い合わせ</a>
 </nav>`;
 
