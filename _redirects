@@ -9,6 +9,10 @@
 # --- www → apex（正規化） ---
 https://www.alllight2018.com/*        https://alllight2018.com/:splat            301!
 
+# --- http → https（常に https で表示。鍵なしのまま開かないように） ---
+http://alllight2018.com/*            https://alllight2018.com/:splat            301!
+http://www.alllight2018.com/*        https://alllight2018.com/:splat            301!
+
 # --- 旧サイト alllight2018.jp（採用系）→ 近い新ページへ個別301 ---
 https://alllight2018.jp/company/*         https://alllight2018.com/about.html      301!
 https://alllight2018.jp/staff/*           https://alllight2018.com/recruit.html    301!
