@@ -197,11 +197,11 @@ function renderAreaPage(area, allAreas, services = [], works = []) {
   const label = labelOf(area);
   const kw = `${area.name} 電気工事`;
   const title = area.isPrefecture ? `${area.name}の電気工事会社｜公共工事の電気設備工事・株式会社オールライト` : `${label}の電気工事・公共工事なら株式会社オールライト｜電気設備工事・施工管理`;
-  const desc = `${area.isPrefecture ? `${area.name}の電気工事会社、株式会社オールライトです。` : ""}${label}で電気工事・公共工事の電気設備工事をお探しなら株式会社オールライトへ。${area.context} 受変電・内線・LED照明改修・施工管理まで自社一気通貫で対応。工事成績評定点でも高評価。無料お見積り・採用相談も受付中。`;
+  const desc = `${area.isPrefecture ? `${area.name}の電気工事会社、株式会社オールライトです。` : ""}${label}で電気工事・公共工事の電気設備工事をお探しなら株式会社オールライトへ。${area.context} 受変電・内線・LED照明改修・施工管理まで元請として全体を管理して対応。工事成績評定点でも高評価。無料お見積り・採用相談も受付中。`;
   const ogimg = "/assets/photos/building-night.jpg";
 
   const faqs = [
-    { q: `${label}で公共工事の電気設備工事を依頼できますか？`, a: `はい。オールライトは神戸市を拠点に、${label}の官公庁・自治体・独立行政法人が発注する電気設備工事に対応しています。積算・入札から施工管理、完成書類の作成までを自社で一貫してお引き受けします。` },
+    { q: `${label}で公共工事の電気設備工事を依頼できますか？`, a: `はい。オールライトは神戸市を拠点に、${label}の官公庁・自治体・独立行政法人が発注する電気設備工事に対応しています。積算・入札から完成検査まで、元請が全体を管理してお引き受けします。` },
     { q: `${label}でどんな電気工事に対応していますか？`, a: `${area.facilities.slice(0, 3).join("・")}などの電気設備工事をはじめ、受変電（キュービクル）、内線・幹線工事、LED照明・省エネ改修、空調・防犯・弱電設備まで幅広く対応します。` },
     { q: `${label}で電気工事・施工管理の求人はありますか？`, a: `はい。${label}エリアで働く電気工事士・施工管理を募集しています。未経験歓迎・資格取得支援・完全週休二日。詳しくは採用ページをご覧ください。` },
     { q: `見積りは無料ですか？`, a: `はい、お見積りは無料です。${label}の案件について、入札のご相談から民間工事のお見積りまでお気軽にお問い合わせください。3営業日以内にご返信します。` }
@@ -265,7 +265,7 @@ ${header(p)}
       <p class="lead" style="margin-top:1.2rem;">
         株式会社オールライトは、神戸市兵庫区を拠点に${esc(label)}の公共施設・官公庁の電気設備工事を手がける電気工事会社です。
         ${esc(area.context)}
-        積算・入札から施工管理、完成書類の作成までを<strong>自社で一気通貫</strong>して対応し、
+        積算・入札から完成検査までを<strong>元請が全体を管理</strong>して対応し、
         発注者の「安心して任せられる」にお応えします。
       </p>
     </div>
@@ -364,7 +364,7 @@ ${header(p, "area")}
           <span class="chip chip-amber">本社エリア</span>
           <h3 class="serif" style="font-weight:900; font-size:1.6rem;">兵庫県</h3>
         </div>
-        <p class="text-sub" style="font-size:.92rem; margin:.7rem 0 1.1rem;">神戸市に本社。県全域の公共施設・官公庁の電気設備工事に、積算から書類まで自社一貫で対応します。</p>
+        <p class="text-sub" style="font-size:.92rem; margin:.7rem 0 1.1rem;">神戸市に本社。県全域の公共施設・官公庁の電気設備工事に、積算から完成検査まで、元請が全体を管理して対応します。</p>
         <p style="font-weight:700; font-size:.9rem; margin-bottom:.5rem;">神戸市</p>
         <div style="display:flex; gap:.5rem; flex-wrap:wrap; margin-bottom:1rem;">
           ${chip("神戸市全域", `${kobe.slug}.html`)}
@@ -430,7 +430,7 @@ function renderServicePage(svc, allServices, areas) {
 
   const faqs = [
     { q: `${svc.name}の見積りは無料ですか？`, a: `はい、お見積りは無料です。現地調査のうえ、適正な内容でご提案します。神戸・兵庫のほか、公共案件は広域で対応します。` },
-    { q: `公共工事（官公庁・自治体）の${svc.name}に対応できますか？`, a: `はい。積算・入札から施工管理、完成書類の作成まで自社で一貫対応。工事成績評定点でも高評価を積み上げています。` },
+    { q: `公共工事（官公庁・自治体）の${svc.name}に対応できますか？`, a: `はい。積算・入札から完成検査まで、元請が全体を管理して対応。工事成績評定点でも高評価を積み上げています。` },
     { q: `施設を使いながらの施工は可能ですか？`, a: `可能です。停電・切替計画や分割施工により、施設の稼働を止めない施工を計画します。` }
   ];
   const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
