@@ -399,7 +399,7 @@ ${header(p, "area")}
       <h2 class="section-title" style="font-size:clamp(1.4rem,3.8vw,2rem);">各地方にも、<span class="hype-mark">施工実績があります。</span></h2>
       <p class="lead" style="margin-top:.9rem; max-width:760px;">
         「遠方だから」で判断しません。防衛省・国土交通省・日本年金機構など、<strong>全国の官公庁案件</strong>を手がけてきました。
-        地方・広域の案件も、自社の施工管理のもとで体制を組んで対応します。
+        地方・広域の案件も、元請として工事全体を管理する体制を組んで対応します。
       </p>
       <div style="display:flex; gap:.5rem; flex-wrap:wrap; margin-top:1.2rem;">
         ${chip("大阪府", `${p}works.html`)}
