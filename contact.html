@@ -27,7 +27,7 @@
   .field > label { display:block; font-weight:700; margin-bottom:.4rem; }
   .field .req { color:#d23; font-size:.8rem; margin-left:.3rem; }
   .field input, .field select, .field textarea {
-    width:100%; padding:.85rem 1rem; border:1.5px solid var(--line); border-radius:10px;
+    box-sizing:border-box; width:100%; padding:.85rem 1rem; border:1.5px solid var(--line); border-radius:10px;
     font-family:inherit; font-size:1rem; background:#fff; transition:border-color .2s;
   }
   .field input:focus, .field select:focus, .field textarea:focus { outline:none; border-color:var(--amber); box-shadow:0 0 0 3px rgba(240,180,0,.18); }
