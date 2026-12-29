@@ -95,11 +95,19 @@
             <option value="公共工事の入札">公共工事の入札に関するご相談</option>
             <option value="発注のご相談">発注のご相談（発注者さま／入札不調・担い手不足）</option>
             <option value="民間工事の見積もり">民間工事のお見積り</option>
+            <option value="1級の方：15分の電話で話したい">1級の方：15分の電話で話したい</option>
             <option value="採用">採用エントリー・ご質問</option>
             <option value="協力会社">協力会社・協業のご相談</option>
             <option value="事業承継・M&A">事業承継・M&Aのご相談（後継者不在の会社さま）</option>
             <option value="その他">その他</option>
           </select>
+        </div>
+
+        <div id="kyu1-fields" class="field" style="display:none;">
+          <label for="callable">電話してよい曜日と時間<span class="req">必須</span></label>
+          <input id="callable" name="電話してよい曜日と時間" type="text" placeholder="例：平日の午後、火・木 など" disabled />
+          <label for="kouji" style="margin-top:.8rem;">これまでの公共工事を1つ（任意）</label>
+          <input id="kouji" name="これまでの公共工事" type="text" placeholder="例：〇〇市の受変電設備更新工事" disabled />
         </div>
 
         <div class="field">
@@ -118,13 +126,13 @@
             <input id="email" name="メールアドレス" type="email" required autocomplete="email" />
           </div>
           <div class="field">
-            <label for="tel">電話番号</label>
+            <label for="tel">電話番号<span class="req" id="tel-req" style="display:none;">必須</span></label>
             <input id="tel" name="電話番号" type="tel" autocomplete="tel" />
           </div>
         </div>
 
         <div class="field">
-          <label for="message">お問い合わせ内容<span class="req">必須</span></label>
+          <label for="message">お問い合わせ内容<span class="req" id="msg-req">必須</span></label>
           <textarea id="message" name="お問い合わせ内容" rows="6" required placeholder="案件の概要、ご希望などをご記入ください。"></textarea>
         </div>
 
@@ -181,12 +189,31 @@
   // 種別の自動選択（recruit→採用 / partner→協力会社）
   (function(){
     var params = new URLSearchParams(location.search);
-    var map = { recruit: "採用", partner: "協力会社", ma: "事業承継・M&A", hacchu: "発注のご相談" };
+    var map = { recruit: "採用", partner: "協力会社", ma: "事業承継・M&A", hacchu: "発注のご相談", kyu1: "1級の方：15分の電話で話したい" };
+    var sel = document.getElementById("type");
     var v = map[params.get("type")];
-    if (v) {
-      var sel = document.getElementById("type");
-      if (sel) sel.value = v;
+    if (v && sel) sel.value = v;
+    // 1級の方の種別のときだけ、電話の欄を出す（それ以外では無効＝送信されない）
+    var kyu = "1級の方：15分の電話で話したい";
+    var block = document.getElementById("kyu1-fields");
+    var callable = document.getElementById("callable");
+    var kouji = document.getElementById("kouji");
+    var tel = document.getElementById("tel");
+    var telReq = document.getElementById("tel-req");
+    var msg = document.getElementById("message");
+    var msgReq = document.getElementById("msg-req");
+    function sync(){
+      var on = !!sel && sel.value === kyu;
+      if (block) block.style.display = on ? "" : "none";
+      if (callable) { callable.disabled = !on; callable.required = on; }
+      if (kouji) { kouji.disabled = !on; kouji.required = false; }
+      if (tel) tel.required = on;
+      if (telReq) telReq.style.display = on ? "" : "none";
+      if (msg) msg.required = !on;
+      if (msgReq) msgReq.style.display = on ? "none" : "";
     }
+    if (sel) sel.addEventListener("change", sync);
+    sync();
   })();
 </script>
 </body>
