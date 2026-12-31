@@ -329,6 +329,24 @@
  ]
 }
 </script>
+<style>
+  body.k1-page{ margin:0; }
+  .k1-page h1, .k1-page h2{ word-break:keep-all; }
+  .k1-page .ph{ display:inline-block; }
+  .k1-hero-bg{ position:absolute; inset:0; background:url('/assets/photos/work-hospital.jpg') 74% center/cover no-repeat; }
+  .k1-hero-ov{ position:absolute; inset:0; background:linear-gradient(90deg, rgba(10,14,22,.9) 0%, rgba(10,14,22,.42) 60%, rgba(10,14,22,.2) 100%); }
+  .k1-page .nums .lab{ font-size:14px; color:var(--k-mute); line-height:1.6; margin-bottom:8px; }
+  .k1-page .nums .n .u{ font-size:.5em; margin-left:.1em; }
+  .k1-quote{ display:grid; grid-template-columns:minmax(0,220px) 1fr; gap:clamp(1.4rem,4vw,3rem); align-items:center; }
+  @media (max-width:700px){
+    .k1-hero-ov{ background:linear-gradient(180deg, rgba(10,14,22,.62) 0%, rgba(10,14,22,.82) 100%); }
+    .k1-page h2.mj{ font-size:clamp(22px,6.4vw,28px); }
+    .k1-page .nums .n{ font-size:26px; }
+    .k1-bar{ display:block; transform:translateY(calc(100% + 40px)); transition:transform .25s ease; }
+    .k1-bar.on{ transform:none; }
+    .k1-quote{ grid-template-columns:1fr; }
+  }
+</style>
 </head>
 <body class="rc k1-page">
 
@@ -352,18 +370,18 @@
 <main>
 
 <section class="dark" style="position:relative; overflow:hidden; padding-block:clamp(72px,9vw,120px) clamp(64px,8vw,104px);">
-  <div style="position:absolute; inset:0; background:url('/assets/photos/hero-02-genba-uchiawase.webp') center/cover; opacity:.22;"></div>
-  <div style="position:absolute; inset:0; background:linear-gradient(90deg,#0a0e16 30%,rgba(10,14,22,.6));"></div>
+  <div class="k1-hero-bg"></div>
+  <div class="k1-hero-ov"></div>
   <div class="wrap" style="position:relative;">
     <p style="font-size:13px; letter-spacing:.14em; color:var(--k-blue-l);">1級電気工事施工管理技士の方へ</p>
-    <h1 class="mj" style="margin-top:14px;"><span style="white-space:nowrap;">子どもが起きている時間に、</span><br /><span style="white-space:nowrap;">家に帰れる施工管理。</span></h1>
+    <h1 class="mj" style="margin-top:14px;"><span class="ph">子どもが</span><span class="ph">起きている時間に、</span><br /><span class="ph">家に帰れる</span><span class="ph">施工管理。</span></h1>
     <p style="margin-top:14px; color:var(--k-mute); font-size:18px;">給料も裁量も、あきらめない。</p>
     <p style="margin-top:28px;"><a class="btn" href="contact.html?type=kyu1">15分だけ電話で話す</a></p>
     <div class="nums" style="margin-top:56px;">
-      <div><div class="n">5時間未満</div><div class="l">残業（月平均）</div></div>
-      <div><div class="n">120日</div><div class="l">年間休日</div></div>
-      <div><div class="n">39–46万円</div><div class="l">月給（公共工事の経験10年ぐらい）<br /><span style="white-space:nowrap;">経験が少ない方は30万〜38万円</span></div></div>
-      <div><div class="n">選べます</div><div class="l">働く場所（神戸周りか、全国か）</div></div>
+      <div><div class="lab">残業（月平均）</div><div class="n">5<span class="u">時間未満</span></div></div>
+      <div><div class="lab">年間休日</div><div class="n">120<span class="u">日</span></div></div>
+      <div><div class="lab">月給（公共工事の経験10年ぐらい）</div><div class="n">39–46<span class="u">万円</span></div><div class="l"><span style="white-space:nowrap;">経験が少ない方は30万〜38万円</span></div></div>
+      <div><div class="lab">働く場所</div><div class="n">選べます</div><div class="l">神戸周りか、全国か</div></div>
     </div>
     <p style="margin-top:28px; font-size:14px; color:var(--k-mute);">1級電気工事施工管理技士の方を、3名募集しています。<br />「家に帰れる」は神戸周りの現場の場合です。遠方の現場では、現地に泊まることがあります。</p>
   </div>
@@ -373,7 +391,7 @@
   <div class="wrap" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:48px; align-items:center;">
     <div>
       <p style="font-size:13px; letter-spacing:.14em; color:var(--k-blue);">代表の言葉</p>
-      <h2 class="mj" style="margin-top:12px;">家族のために働いて、家族を置きっぱなしにしていました。</h2>
+      <h2 class="mj" style="margin-top:12px;"><span class="ph">家族のために働いて、</span><span class="ph">家族を置きっぱなし</span><span class="ph">にしていました。</span></h2>
       <p style="margin-top:20px;">家族にいい給料を渡したくて、独立しました。残業も土日の仕事も、どんどん受けました。気づくと、家族のために働いているのに、家族を置きっぱなしにしていました。だから、残業をやめました。</p>
       <p style="margin-top:14px;">早く帰る代わりに、給料や権限を下げる。そういう会社にはしません。現場の進め方は任せます。入った順番ではなく、仕事で評価します。</p>
       <p style="margin-top:18px; font-size:14px; color:var(--k-sub);">代表取締役　名里雄太<br />1級電気工事施工管理技士</p>
@@ -384,7 +402,7 @@
 
 <section>
   <div class="wrap">
-    <h2 class="mj">早く帰れるのは、書類を一人で持たないからです。</h2>
+    <h2 class="mj"><span class="ph">早く帰れるのは、</span><span class="ph">書類を一人で</span><span class="ph">持たないからです。</span></h2>
     <p style="margin-top:20px; max-width:44em; color:var(--k-sub);">社長が施工管理の仕事を書き出したら、約半分が書類づくりでした。社長の書類は、事務のスタッフが先に作り、社長が確かめて出す形に変えました。施工管理の全員に広げている途中です。</p>
     <div style="margin-top:48px; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:0;">
       <div class="rule" style="padding:26px 24px 26px 0;"><p style="font-size:13px; color:var(--k-blue); letter-spacing:.1em;">事務</p><p class="mj" style="font-size:22px; margin-top:6px;">先に作る</p><p class="sub" style="margin-top:8px;">検査の記録、写真、完成書類など</p></div>
@@ -416,7 +434,7 @@
 <section class="dark">
   <div class="wrap" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:56px; align-items:start;">
     <div>
-      <h2 class="mj" style="color:#fff;"><span style="white-space:nowrap;">早く帰れて、任される。</span></h2>
+      <h2 class="mj" style="color:#fff;"><span class="ph">早く帰れて、</span><span class="ph">任される。</span></h2>
       <p class="sub" style="margin-top:18px;">現場の進め方は、あなたに任せます。入った順番ではなく、仕事で評価します。月に1回、社長と15分話します。困っている事も、やりたい事も、直接言えます。昇給は年2回、賞与も年2回です。</p>
     </div>
     <div style="font-size:15px; line-height:2; color:var(--k-mute);">
@@ -433,7 +451,7 @@
 
 <section>
   <div class="wrap">
-    <h2 class="mj">月給は、公共工事の経験で2つに分けています。</h2>
+    <h2 class="mj"><span class="ph">月給は、</span><span class="ph">公共工事の経験で</span><span class="ph">2つに分けています。</span></h2>
     <div class="nums" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); margin-top:40px; border-top:1px solid var(--k-line);">
       <div style="border-bottom:1px solid var(--k-line); padding:22px 0;"><div class="mj" style="font-size:clamp(30px,4vw,44px); color:var(--k-ink);">39万〜46万円</div><div class="sub" style="margin-top:6px; font-size:14px;">公共工事の経験が10年ぐらいの方（役職手当は別です）</div></div>
       <div style="border-bottom:1px solid var(--k-line); padding:22px 0;"><div class="mj" style="font-size:clamp(30px,4vw,44px); color:var(--k-ink);">30万〜38万円</div><div class="sub" style="margin-top:6px; font-size:14px;">公共工事の経験が少ない方（1級をお持ちなら応募できます）</div></div>
@@ -445,7 +463,7 @@
 <section class="paper2">
   <div class="wrap" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:56px; align-items:center;">
     <div>
-      <h2 class="mj"><span style="white-space:nowrap;">神戸周りの現場か、全国の現場か。</span><br /><span style="white-space:nowrap;">入社の時に選べます。</span></h2>
+      <h2 class="mj"><span class="ph">神戸周りの現場か、</span><span class="ph">全国の現場か。</span><br /><span class="ph">入社の時に選べます。</span></h2>
       <p class="sub" style="margin-top:18px;">工事54件のうち、兵庫県内は30件、ほかの都府県は24件です。</p>
       <div style="margin-top:22px;">
         <div style="font-size:13px; color:var(--k-sub);">兵庫県内　30件</div>
@@ -468,7 +486,7 @@
 
 <section id="kazoku">
   <div class="wrap">
-    <h2 class="mj">ご家族と話す時は、ここを見せてください。</h2>
+    <h2 class="mj"><span class="ph">ご家族と話す時は、</span><span class="ph">ここを見せてください。</span></h2>
     <div style="margin-top:36px; max-width:52em;">
       <p class="mj" style="font-size:19px;">何時に終わりますか。</p><p class="sub" style="margin-top:6px;">定時は17時です。残業は月平均5時間未満です。</p>
       <p class="mj" style="font-size:19px; margin-top:28px;">休みはありますか。</p><p class="sub" style="margin-top:6px;">年間120日です。土日に出た日は、別の日に休みます。</p>
@@ -483,7 +501,7 @@
 <section class="paper2">
   <div class="wrap" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:56px;">
     <div>
-      <h2 class="mj">先に、お伝えしておきます。</h2>
+      <h2 class="mj"><span class="ph">先に、</span><span class="ph">お伝えしておきます。</span></h2>
       <ul style="margin-top:22px; padding:0; list-style:none; color:var(--k-sub);">
         <li class="rule" style="padding:12px 0;">全国の現場を選んだ方は、遠い現場、出張、現場近くの滞在があります</li>
         <li class="rule" style="padding:12px 0;">土日に出る日があり、別の日に休みます</li>
@@ -522,9 +540,21 @@
   </div>
 </section>
 
+<section class="paper2">
+  <div class="wrap k1-quote">
+    <div><img src="/assets/photos/member-03-crop.jpg" alt="施工管理部 部長 I" loading="lazy" decoding="async" style="width:100%; height:auto; display:block; border-radius:2px;" /></div>
+    <div>
+      <p class="sub" style="font-size:13px;">施工管理部 部長 I　入社6年目</p>
+      <p class="mj" style="font-size:22px; margin-top:10px;">「何事も予定通り、決めた通りに済んだら嬉しいです。」</p>
+      <p class="sub" style="margin-top:18px;">いまの仕事は、施工管理全般と部下の育成です。社長からお誘いいただきました。</p>
+      <p class="sub" style="margin-top:12px;">応募を考えている人へ：「やりがいあります。休みしっかりあります。」</p>
+    </div>
+  </div>
+</section>
+
 <section class="dark" style="padding-block:clamp(72px,9vw,110px);">
   <div class="wrap" style="text-align:left;">
-    <h2 class="mj" style="color:#fff;">まずは15分だけ、電話で話しませんか。</h2>
+    <h2 class="mj" style="color:#fff;"><span class="ph">まずは15分だけ、</span><span class="ph">電話で話しませんか。</span></h2>
     <p class="sub" style="margin-top:16px;">代表の名里が話します。履歴書はいりません。</p>
     <p style="margin-top:28px;"><a class="btn" href="contact.html?type=kyu1">15分だけ電話で話す</a></p>
   </div>
@@ -542,5 +572,10 @@
 </footer>
 
 <script src="assets/site.js"></script>
+<script>
+(function(){ var bar = document.querySelector('.k1-bar'); if (!bar) return;
+  function t(){ bar.classList.toggle('on', window.scrollY > 600); }
+  window.addEventListener('scroll', t, { passive: true }); t(); })();
+</script>
 </body>
 </html>
