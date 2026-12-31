@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  issues: write   # Instagram取得の問題をIssueで知らせるため
 
 jobs:
   sync:
@@ -32,6 +33,63 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           SITE_ORIGIN: https://alllight2018.com
         run: npm run build
+
+      - name: トークンを自動更新（期限が近いときだけ・設定がある場合）
+        if: always()
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_APP_ID: ${{ secrets.IG_APP_ID }}
+          IG_APP_SECRET: ${{ secrets.IG_APP_SECRET }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: |
+          status_reason=""
+          [ -f data/instagram-status.json ] && status_reason=$(jq -r '.reason // ""' data/instagram-status.json)
+          if [ "$status_reason" != "token_expiring" ]; then echo "更新の必要はありません。"; exit 0; fi
+          if [ -z "$IG_APP_ID" ] || [ -z "$IG_APP_SECRET" ] || [ -z "$GH_PAT" ]; then
+            echo "自動更新の設定（IG_APP_ID / IG_APP_SECRET / GH_PAT）がないため、更新はスキップします。"
+            exit 0
+          fi
+          NEW=$(curl -sS -G "https://graph.facebook.com/v20.0/oauth/access_token" \
+            --data-urlencode "grant_type=fb_exchange_token" \
+            --data-urlencode "client_id=$IG_APP_ID" \
+            --data-urlencode "client_secret=$IG_APP_SECRET" \
+            --data-urlencode "fb_exchange_token=$IG_TOKEN" | jq -r '.access_token // empty')
+          if [ -z "$NEW" ]; then echo "更新に失敗しました（今のトークンのまま）。"; exit 0; fi
+          printf '%s' "$NEW" | GH_TOKEN="$GH_PAT" gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY"
+          echo "IG_TOKEN を自動で更新しました。"
+
+      - name: Instagramの状態を確認
+        id: ig
+        if: always()
+        run: |
+          if [ -f data/instagram-status.json ]; then
+            echo "problem=$(jq -r '.problem // false' data/instagram-status.json)" >> "$GITHUB_OUTPUT"
+            echo "message=$(jq -r '.message // "問題はありません。"' data/instagram-status.json)" >> "$GITHUB_OUTPUT"
+            echo "reason=$(jq -r '.reason // ""' data/instagram-status.json)" >> "$GITHUB_OUTPUT"
+          else
+            echo "problem=true" >> "$GITHUB_OUTPUT"
+            echo "message=Instagramの状態ファイルがありません。ビルドを確認してください。" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 問題があればIssueで知らせる（直ればIssueを閉じる）
+        if: always() && steps.ig.outputs.problem != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROBLEM: ${{ steps.ig.outputs.problem }}
+          MSG: ${{ steps.ig.outputs.message }}
+        run: |
+          gh label create instagram-alert --color D93F0B --description "Instagram自動表示の確認" --force >/dev/null 2>&1 || true
+          open=$(gh issue list --label instagram-alert --state open --json number --jq '.[].number')
+          if [ "$PROBLEM" = "true" ]; then
+            if [ -z "$open" ]; then
+              body="$MSG"$'\n\n'"この通知は自動で作られました。対応後は、このIssueを閉じてください。"$'\n'"手順書：docs/instagram-setup.md"
+              gh issue create --label instagram-alert --title "Instagram自動表示に確認が必要です" --body "$body"
+            fi
+          else
+            for n in $open; do
+              gh issue close "$n" --comment "Instagram取得が正常に戻りました（自動で閉じています）。"
+            done
+          fi
 
       - name: 変更をコミット＆プッシュ
         run: |
