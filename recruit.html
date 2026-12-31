@@ -302,6 +302,10 @@
   .rc-hero h1{font-family:"Shippori Mincho","Noto Serif JP",serif; font-weight:600; letter-spacing:.03em;}
   .rc-hero .bg::after{background:linear-gradient(90deg, rgba(10,14,22,.9) 0%, rgba(10,14,22,.42) 60%, rgba(10,14,22,.2) 100%);}
   .rc-head .big, .rc-entrybig .big{display:none;}
+  .rc-head::before{transform:none !important;}
+  .rc-btn, .rc-entry, .rc-burger, .rc-btn-azure, .rc-btn-ghost, .rc-btn-dark{border-radius:2px !important; box-shadow:none !important;}
+  .fab{border-radius:2px !important; box-shadow:none !important;}
+  .ai-summary{border-radius:0 !important; box-shadow:none !important; border-left:0 !important; border-top:1px solid var(--line) !important; border-bottom:1px solid var(--line) !important;}
   .rc-step{background:none; border-radius:0; border-bottom:1px solid var(--line); padding:.9rem 0;}
   .rc-step .lv{background:none; color:var(--azure); font-family:var(--head); font-style:normal; font-weight:700; min-width:0; border-radius:0; padding:0;}
   .rc-pcard, .rc-msg .photo{border-radius:0;}
@@ -419,7 +423,6 @@
     </div>
 
     <div style="display:flex; gap:1.2rem; align-items:center; margin-top:2rem; flex-wrap:wrap;">
-      <img src="/assets/photos/member-04.jpg" alt="総務部 M 部長" loading="lazy" style="width:150px; aspect-ratio:4/5; object-fit:cover; object-position:center 20%; border-radius:14px; flex:none;" />
       <div style="flex:1; min-width:220px;">
         <p style="font-size:.78rem; font-weight:700; color:var(--azure-2); margin:0;">総務部</p>
         <p style="font-family:var(--disp); font-style:italic; font-weight:900; font-size:1.5rem; color:#fff; margin:.2rem 0 .4rem;">M<small style="font-family:var(--body); font-style:normal; font-size:.8rem; margin-left:.4rem; color:var(--azure-2);">部長</small></p>

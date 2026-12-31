@@ -36,6 +36,9 @@
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://alllight2018.com/"}, {"@type": "ListItem", "position": 2, "name": "お問い合わせ", "item": "https://alllight2018.com/contact.html"}]}
 </script>
 <style>body{margin:0;}</style>
+<style>
+  .kyu1-contact .fab-stack a[href="/recruit.html"]{display:none !important;}
+</style>
 </head>
 <body>
 
@@ -207,6 +210,11 @@
     var telReq = document.getElementById("tel-req");
     var msg = document.getElementById("message");
     var msgReq = document.getElementById("msg-req");
+    var kyuPage = params.get("type") === "kyu1";
+    var heroH1 = document.querySelector(".hero h1");
+    var heroOrigH1 = heroH1 ? heroH1.innerHTML : "";
+    var lead = document.querySelector("p.lead");
+    var leadOrig = lead ? lead.innerHTML : "";
     var companyField = document.getElementById("company-field");
     var companyInput = document.getElementById("company");
     var msgField = document.getElementById("message-field");
@@ -216,6 +224,18 @@
     var heroOrig = heroBg ? heroBg.style.backgroundImage : "";
     function sync(){
       var on = !!sel && sel.value === kyu;
+      var look = kyuPage && on;
+      document.body.classList.toggle("kyu1-contact", look);
+      if (heroH1) heroH1.innerHTML = look ? "15分だけ、<br>電話で話しませんか" : heroOrigH1;
+      var heroSub = document.getElementById("kyu1-hero-sub");
+      if (look && !heroSub && heroH1) {
+        heroSub = document.createElement("p"); heroSub.id = "kyu1-hero-sub";
+        heroSub.style.cssText = "margin-top:.6rem; color:#fff; font-size:1rem; line-height:1.8;";
+        heroSub.textContent = "代表の名里が話します。履歴書はいりません。";
+        heroH1.insertAdjacentElement("afterend", heroSub);
+      }
+      if (heroSub) heroSub.style.display = look ? "" : "none";
+      if (lead) lead.innerHTML = look ? "<strong>3営業日以内</strong>にご返信いたします。" : leadOrig;
       if (block) block.style.display = on ? "" : "none";
       if (callable) { callable.disabled = !on; callable.required = on; }
       if (kouji) {
@@ -233,7 +253,7 @@
       if (email) email.required = !on;
       if (emailReq) { emailReq.textContent = on ? "任意" : "必須"; emailReq.style.color = on ? "var(--muted)" : ""; }
       if (heroBg) heroBg.style.backgroundImage = on ? "url('/assets/photos/work-hospital.jpg')" : heroOrig;
-      var ki = document.getElementById("kyu-intro"); if (ki) ki.style.display = on ? "" : "none";
+      var ki = document.getElementById("kyu-intro"); if (ki) ki.style.display = "none";
     }
     if (sel) sel.addEventListener("change", sync);
     sync();
