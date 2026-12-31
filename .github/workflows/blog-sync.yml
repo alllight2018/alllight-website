@@ -67,7 +67,7 @@ jobs:
           open=$(gh issue list --label instagram-alert --state open --json number --jq '.[].number')
           if [ "$PROBLEM" = "true" ]; then
             if [ -z "$open" ]; then
-              body="Instagram投稿の取得に失敗しました（理由: ${REASON}）。前の投稿はそのまま残っています。"$'\n\n'"対応後は、このIssueを閉じてください。"$'\n'"手順書：docs/instagram-setup.md"
+              body="Instagram投稿の取得に失敗しました（理由: ${REASON}）。前の投稿はそのまま残っています。"$'\n\n'"対応後は、このIssueを閉じてください。"
               gh issue create --label instagram-alert --title "Instagram自動表示に確認が必要です" --body "$body"
             fi
           else
