@@ -294,12 +294,26 @@
  ]
 }
 </script>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+  body{margin:0;}
+  .ph{display:inline-block;}
+  .rc-hero .ghost, .rc-hero .rc-scroll{display:none;}
+  .rc-hero h1{font-family:"Shippori Mincho","Noto Serif JP",serif; font-weight:600; letter-spacing:.03em;}
+  .rc-hero .bg::after{background:linear-gradient(90deg, rgba(10,14,22,.9) 0%, rgba(10,14,22,.42) 60%, rgba(10,14,22,.2) 100%);}
+  .rc-head .big, .rc-entrybig .big{display:none;}
+  .rc-step{background:none; border-radius:0; border-bottom:1px solid var(--line); padding:.9rem 0;}
+  .rc-step .lv{background:none; color:var(--azure); font-family:var(--head); font-style:normal; font-weight:700; min-width:0; border-radius:0; padding:0;}
+  .rc-pcard, .rc-msg .photo{border-radius:0;}
+  div[style*="border-top:4px solid var(--azure)"]{border-radius:0 !important;}
+  @media (max-width:700px){ .rc-hero .bg::after{background:linear-gradient(180deg, rgba(10,14,22,.62), rgba(10,14,22,.85));} }
+</style>
 </head>
 <body class="rc">
 
 <!-- ===== 固定ヘッダー ===== -->
 <header class="rc-header">
-  <a class="brand" href="./"><b>ALLLIGHT</b><span>株式会社オールライト 採用サイト</span></a>
+  <a class="brand" href="./" aria-label="株式会社オールライト トップへ"><img src="/assets/logo.svg" alt="株式会社オールライト" width="150" height="23" style="height:23px; width:auto;" /></a>
   <nav class="rc-nav">
     <a class="rc-entry" href="contact.html?type=recruit">ENTRY</a>
     <button class="rc-burger nav-toggle" aria-label="メニュー" aria-controls="mmenu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -316,20 +330,19 @@
 
 <!-- ===== ヒーロー ===== -->
 <section class="rc-hero">
-  <div class="bg"></div>
-  <div class="ghost">ALLLIGHT</div>
+  <div class="bg" style="background:url('/assets/photos/work-hospital.jpg') 74% center/cover no-repeat;"></div>
   <div class="wrap inner">
     <p class="eyebrow">神戸の電気工事会社の施工管理採用 ／ 経験者 歓迎・新卒 2028年卒</p>
-    <h1>神戸で、電気工事の<em>その先へ。</em><br />施工管理という次のステージ。</h1>
+    <h1><span class="ph">神戸で、</span><span class="ph">公共の電気工事を</span><br /><span class="ph">一緒にする人へ</span></h1>
     <p class="lead">神戸から全国へ。公共施設・官公庁の電気設備工事で、あなたの経験が“まちの当たり前”を支える。<strong style="color:#fff;">電気工事の経験を活かして、現場を動かす施工管理へ。</strong>1級電気工事施工管理技士の資格をお持ちの方（公共工事の経験が少ない方も応募できます）を3名募集します。</p>
     <div class="cta">
       <a class="rc-btn rc-btn-azure" href="contact.html?type=recruit">エントリーする →</a>
-      <a class="rc-btn rc-btn-ghost" href="#info">募集要項を見る</a>
+      <a class="rc-btn rc-btn-ghost" href="#youkou">募集要項を見る</a>
     </div>
   </div>
   <div class="rc-scroll">SCROLL<i></i></div>
 </section>
-<div class="wrap"><div class="ai-summary"><p><b>要点：</b>株式会社オールライトは神戸市に本社を置く電気工事会社で、官公庁・公共施設の電気設備工事を全国で手がけています。新卒（2028年卒・5名予定）を募集中です。中途は2027年1月から募集を始め、1級電気工事施工管理技士の資格をお持ちの方（公共工事の経験が少ない方も応募できます）を3名採用予定です。月平均5時間未満です。施工管理と電気工事士の仕事があり、資格取得は会社が費用を負担します。完全週休2日制、年間休日120日です。</p></div></div>
+<div class="wrap"><div class="ai-summary"><p><b>要点：</b>株式会社オールライトは神戸市に本社を置く電気工事会社で、官公庁・公共施設の電気設備工事を全国で手がけています。新卒（2028年卒・5名予定）を募集中です。中途は2027年1月から募集を始め、1級電気工事施工管理技士の資格をお持ちの方（公共工事の経験が少ない方も応募できます）を3名採用予定です。残業は月平均5時間未満です。施工管理と電気工事士の仕事があり、資格取得は会社が費用を負担します。完全週休2日制、年間休日120日です。</p></div></div>
 
 <!-- ===== 入口（3つ） ===== -->
 <section class="pad" style="padding-block:clamp(2.5rem,6vw,4rem);">
@@ -350,23 +363,6 @@
         <b style="font-size:1rem;">未経験の方、新卒の方</b>
         <p class="text-sub" style="font-size:.88rem; margin-top:.35rem; line-height:1.75;">新卒（2028年卒・5名予定）、未経験スタート可。募集要項はこちら。</p>
       </a>
-    </div>
-  </div>
-</section>
-
-<!-- ===== MESSAGE ===== -->
-<section class="pad">
-  <div class="wrap">
-    <div class="rc-head left"><span class="lbl">代表メッセージ</span><div class="big">MESSAGE</div></div>
-    <div class="rc-msg reveal">
-      <div>
-        <h2>「現状維持は、つまらない。」<br />変わり続ける会社で、人生をブチアゲろ。</h2>
-        <p>私たちは、神戸を拠点に公共工事の電気設備工事を全国で手がけています。経営事項審査P854点、工事成績評定点 最高86点——数字で信頼を示せる会社です。</p>
-        <p>でも、本当に大事なのは「人」。評価は時間ではなく成果で。資格と技術で“1000人に1人”を育てる。がんばりたい人も、暮らしを大事にしたい人も、まっすぐ働ける会社を、一緒につくりましょう。</p>
-        <p class="sign">株式会社オールライト 代表取締役<br /><b>名里 雄太</b></p>
-        <a class="rc-btn rc-btn-dark" href="about.html" style="margin-top:1.2rem;">会社を知る →</a>
-      </div>
-      <div class="photo"><img src="/assets/photos/daihyo.jpg" alt="代表取締役 名里 雄太" loading="lazy" /></div>
     </div>
   </div>
 </section>
@@ -393,32 +389,6 @@
   </div>
 </section>
 
-<!-- ===== WANTED 求める人物像 ===== -->
-<section class="pad">
-  <div class="wrap">
-    <div class="rc-head"><span class="lbl">求める人物像</span><div class="big">WANTED</div></div>
-    <p class="sub reveal" style="max-width:40em; margin:0 0 1.6rem; font-size:1.02rem; line-height:1.9;">今、オールライトで活躍しているメンバーには、次のような共通点があります。</p>
-    <div class="reveal" style="display:grid; gap:1rem;">
-      <div style="display:grid; grid-template-columns:auto 1fr; gap:1.2rem; align-items:center; background:var(--paper); border:1px solid var(--line); border-top:4px solid var(--azure); border-radius:16px; padding:1.4rem 1.5rem;">
-        <div style="font-family:var(--disp); font-style:italic; font-weight:900; font-size:2.6rem; color:var(--azure); line-height:1;">01</div>
-        <div><h3 style="font-family:var(--head); font-weight:900; font-size:1.15rem; margin:0 0 .3rem;">まじめで、素直な方</h3><p style="margin:0; color:var(--sub); font-size:.92rem; line-height:1.8;">教わったことを素直に受け止め、コツコツと取り組める方です。</p></div>
-      </div>
-      <div style="display:grid; grid-template-columns:auto 1fr; gap:1.2rem; align-items:center; background:var(--paper); border:1px solid var(--line); border-top:4px solid var(--azure); border-radius:16px; padding:1.4rem 1.5rem;">
-        <div style="font-family:var(--disp); font-style:italic; font-weight:900; font-size:2.6rem; color:var(--azure); line-height:1;">02</div>
-        <div><h3 style="font-family:var(--head); font-weight:900; font-size:1.15rem; margin:0 0 .3rem;">決められたことを、決められたとおりにできる方</h3><p style="margin:0; color:var(--sub); font-size:.92rem; line-height:1.8;">公共工事は、仕様書や手順どおりに進めることが基本です。ルールを守り、確実に仕事を進められる方を大切にします。</p></div>
-      </div>
-      <div style="display:grid; grid-template-columns:auto 1fr; gap:1.2rem; align-items:center; background:var(--paper); border:1px solid var(--line); border-top:4px solid var(--azure); border-radius:16px; padding:1.4rem 1.5rem;">
-        <div style="font-family:var(--disp); font-style:italic; font-weight:900; font-size:2.6rem; color:var(--azure); line-height:1;">03</div>
-        <div><h3 style="font-family:var(--head); font-weight:900; font-size:1.15rem; margin:0 0 .3rem;">報告・連絡・相談ができる方</h3><p style="margin:0; color:var(--sub); font-size:.92rem; line-height:1.8;">現場は一人では動きません。進捗や困りごとを早めに共有できる方と、チームで仕事をしたいと考えています。</p></div>
-      </div>
-      <div style="display:grid; grid-template-columns:auto 1fr; gap:1.2rem; align-items:center; background:var(--paper); border:1px solid var(--line); border-top:4px solid var(--azure); border-radius:16px; padding:1.4rem 1.5rem;">
-        <div style="font-family:var(--disp); font-style:italic; font-weight:900; font-size:2.6rem; color:var(--azure); line-height:1;">04</div>
-        <div><h3 style="font-family:var(--head); font-weight:900; font-size:1.15rem; margin:0 0 .3rem;">部活動や習い事を、長く続けてこられた方</h3><p style="margin:0; color:var(--sub); font-size:.92rem; line-height:1.8;">ひとつのことを長く続けてこられた方は、コツコツ取り組む力があると考えています。</p></div>
-      </div>
-    </div>
-    <p class="sub reveal" style="max-width:40em; margin:1.8rem 0 0; line-height:1.9;">公共工事には、法令や発注者のルールがあります。会社にも、独自のルールがあります。ルールがあることで働きやすくなると感じられる方と、一緒に働きたいと考えています。</p>
-  </div>
-</section>
 <!-- ===== WORK ===== -->
 <section class="pad" style="background:var(--paper-2);">
   <div class="wrap">
@@ -444,7 +414,7 @@
       <article class="rc-pcard"><img class="rc-ph" src="/assets/photos/member-03-crop.jpg" alt="施工管理部 部長 I" loading="lazy" style="aspect-ratio:1/1; object-position:center;" /><div class="bd"><div class="who">I<small>施工管理部 部長</small></div><p class="meta">入社6年目</p><p class="q">「何事も予定通り、決めた通りに済んだら嬉しいです。」</p><details class="qa"><summary>全文を読む</summary><p><b>Q1 入社のきっかけ・決め手</b><br />社長からお誘いいただきました。</p><p><b>Q2 いまの仕事内容</b><br />施工管理全般と部下の育成です。</p><p><b>Q3 やりがい・嬉しかった瞬間</b><br />何事も予定通り、決めた通りに済んだら嬉しいです。</p><p><b>Q4 大変だったこと／乗り越え方</b><br />知らなければいけなかったことを勉強しておらず大変なことになった。社長に教えてもらいました。ミスはミスと認め、建設的なやり取りができるように冷静に打ち合わせを行う。</p><p><b>Q5 ここが好き・社風</b><br />しっかりとお休みがあるところ。有休がとりやすいところ。</p><p><b>Q6 これからの目標</b><br />1級土木施工管理技術検定取りたい。</p><p><b>Q7 応募を考えている人へ</b><br />やりがいあります。休みしっかりあります。</p></details></div></article>
       <article class="rc-pcard"><img class="rc-ph" src="/assets/photos/member-02.jpg" alt="工事部の社員（イニシャルT）" loading="lazy" style="object-position:center 20%;" /><div class="bd"><div class="who">T<small>工事部</small></div><p class="meta">2026年4月入社</p><p class="q">「ブレーカーを上げた際に、無事に電気が点灯した瞬間に大きな喜びと達成感を感じます。」</p><details class="qa"><summary>全文を読む</summary><p><b>Q1 入社のきっかけ・決め手</b><br />未経験からでも安心して働ける環境が整っており、資格取得に向けた勉強会の実施や、資格取得をサポートする支援制度が充実している点です。</p><p><b>Q2 いまの仕事内容</b><br />マンションの各部屋にあるコンセントや照明器具の取り付け、分電盤の設置作業などを行っています。</p><p><b>Q3 やりがい・嬉しかった瞬間</b><br />ブレーカーを上げた際に、無事に電気が点灯した瞬間に大きな喜びと達成感を感じます。</p><p><b>Q4 大変だったこと／乗り越え方</b><br />覚えることが多く大変ですが、分からないことがあれば、その都度先輩に質問し、一つずつ知識や技術を身につけるようにしています。</p><p><b>Q5 ここが好き・社風</b><br />皆さんとても優しく、分からないことや困ったことがあっても気軽に相談できる環境です。困った際にはすぐに助けていただけるので、とても心強く感じています。</p><p><b>Q6 これからの目標</b><br />取れる資格は全部取りたいです。</p><p><b>Q7 応募を考えている人へ</b><br />迷っているのであれば、まずは一歩踏み出して挑戦してみることが大切だと思います。</p></details></div></article>
       <article class="rc-pcard"><img class="rc-ph" src="/assets/photos/member-01.jpg" alt="工事部の社員（イニシャルY）" loading="lazy" style="object-position:center 20%;" /><div class="bd"><div class="who">Y<small>工事部</small></div><p class="meta">2026年入社</p><p class="q">「人の良さと残業がないというのに仕事を終わらせることができる技術力の高さ、そこに惹かれました！」</p><details class="qa"><summary>全文を読む</summary><p><b>Q1 入社のきっかけ・決め手</b><br />人の良さと残業がないというのに仕事を終わらせることができる技術力の高さ、そこに惹かれました！</p><p><b>Q2 いまの仕事内容</b><br />新築マンションの家具の取り付けや配線をしています。そして第一種電気工事士の資格取得のため勉強をしています。</p><p><b>Q3 やりがい・嬉しかった瞬間</b><br />マンションなので1階層ずつ上がっていき、15階にたどり着いた時とても達成感がありました。</p><p><b>Q4 大変だったこと／乗り越え方</b><br />全てが初めてだったので指示を受けても何もわかりませんでした。先輩方にわからないことは全て聞くようにしているので助かっています。</p><p><b>Q5 ここが好き・社風</b><br />皆さんが仲良くしていただいているのでとても居心地がいいです。ルールがしっかりしているので皆が間違えないルートがあるのはとてもいいと思います。</p><p><b>Q6 これからの目標</b><br />知識、経験をもっと蓄えて先輩方に追いつきどんな状況に対しても柔軟に対応できるようになりたいです！</p><p><b>Q7 応募を考えている人へ</b><br />私は職場において1番大事なことは『人』だと思います。オールライトは人、社員をとても大切にしている社長、社員同士が仲の良い環境があるので、ぜひ一緒に働きましょう！</p></details></div></article>
-      <article class="rc-pcard"><img class="rc-ph" src="/assets/photos/interview-dan.jpg" alt="段さん（施工管理部）" loading="lazy" /><div class="bd"><div class="who">D<small>施工管理部</small></div><p class="meta">未経験から挑戦中</p><p class="q">「現場の職人さんに名前で呼んでいただけたことやわからないことをいろいろ教えてくださったこと。」</p><details class="qa"><summary>全文を読む</summary><p><b>Q1 入社のきっかけ・決め手</b><br />社長の人柄と電気のことを学び自己成長出来ると思った。</p><p><b>Q2 いまの仕事内容</b><br />船舶への電気給電設備工事の施工管理、未経験なので右も左もわからなく、ただ精一杯自分の出来ることをやっています。</p><p><b>Q3 やりがい・嬉しかった瞬間</b><br />現場の職人さんに名前で呼んでいただけたことやわからないことをいろいろ教えてくださったこと。</p><p><b>Q4 大変だったこと／乗り越え方</b><br />未経験なので何もわからなくすべてが大変で只今乗り越え中。</p><p><b>Q5 ここが好き・社風</b><br />皆さん明るく元気。</p><p><b>Q6 これからの目標</b><br />1級電気工事施工管理技士。</p><p><b>Q7 応募を考えている人へ</b><br />皆さんいい人ばっかり。人間関係で悩んでる方は勇気を出して応募して頂きたい。人生一度きり、毎日笑顔ですごしましょう。何事でもそうでしょうけど未経験の方は正直大変です覚悟がいると思います、けど一歩ずつでいいと思います。未経験の私が一歩前を歩いてます。</p></details></div></article>
+      <article class="rc-pcard"><img class="rc-ph" src="/assets/photos/interview-dan.jpg" alt="施工管理部の社員（イニシャルD）" loading="lazy" /><div class="bd"><div class="who">D<small>施工管理部</small></div><p class="meta">未経験から挑戦中</p><p class="q">「現場の職人さんに名前で呼んでいただけたことやわからないことをいろいろ教えてくださったこと。」</p><details class="qa"><summary>全文を読む</summary><p><b>Q1 入社のきっかけ・決め手</b><br />社長の人柄と電気のことを学び自己成長出来ると思った。</p><p><b>Q2 いまの仕事内容</b><br />船舶への電気給電設備工事の施工管理、未経験なので右も左もわからなく、ただ精一杯自分の出来ることをやっています。</p><p><b>Q3 やりがい・嬉しかった瞬間</b><br />現場の職人さんに名前で呼んでいただけたことやわからないことをいろいろ教えてくださったこと。</p><p><b>Q4 大変だったこと／乗り越え方</b><br />未経験なので何もわからなくすべてが大変で只今乗り越え中。</p><p><b>Q5 ここが好き・社風</b><br />皆さん明るく元気。</p><p><b>Q6 これからの目標</b><br />1級電気工事施工管理技士。</p><p><b>Q7 応募を考えている人へ</b><br />皆さんいい人ばっかり。人間関係で悩んでる方は勇気を出して応募して頂きたい。人生一度きり、毎日笑顔ですごしましょう。何事でもそうでしょうけど未経験の方は正直大変です覚悟がいると思います、けど一歩ずつでいいと思います。未経験の私が一歩前を歩いてます。</p></details></div></article>
       <article class="rc-pcard invite"><div class="bd"><b style="font-size:1.1rem;">次は、<br />あなたの声が<br />ここに。</b><p class="q" style="margin-top:.8rem;">まずは話を聞くだけでもOK。</p></div></article>
     </div>
 
@@ -463,6 +433,7 @@
 <section id="career" class="pad">
   <div class="wrap">
     <div class="rc-head left"><span class="lbl">成長とキャリア</span><div class="big">CAREER</div></div>
+    <h2 style="font-family:'Shippori Mincho',serif; font-weight:600; font-size:clamp(1.6rem,4vw,2.2rem); line-height:1.5; margin:.2rem 0 1rem;"><span class="ph">神戸で、電気工事の</span><span class="ph">その先へ。</span><br /><span class="ph">施工管理という次のステージ。</span></h2>
     <p class="sub reveal" style="max-width:40em; margin:0 0 1.4rem; line-height:1.9;">「できること」が一段ずつ増えていく。新卒は未経験スタートでも、<b style="color:var(--ink);">Lv.1からLv.6（人に教える側）へ</b>。資格はすべて会社が全面支援します。</p>
     <div class="rc-steps reveal">
       <div class="rc-step"><span class="lv">Lv.1</span><p>誰かについて、一緒に仕事をする</p></div>
@@ -535,8 +506,51 @@
   </div>
 </section>
 
-<!-- ===== INFORMATION 募集要項 ===== -->
+<!-- ===== MESSAGE ===== -->
 <section class="pad" id="info">
+  <div class="wrap">
+    <div class="rc-head left"><span class="lbl">代表メッセージ</span><div class="big">MESSAGE</div></div>
+    <div class="rc-msg reveal">
+      <div>
+        <h2>「現状維持は、つまらない。」<br />変わり続ける会社で、人生をブチアゲろ。</h2>
+        <p>私たちは、神戸を拠点に公共工事の電気設備工事を全国で手がけています。経営事項審査P854点、工事成績評定点 最高86点——数字で信頼を示せる会社です。</p>
+        <p>でも、本当に大事なのは「人」。評価は時間ではなく成果で。資格と技術で“1000人に1人”を育てる。がんばりたい人も、暮らしを大事にしたい人も、まっすぐ働ける会社を、一緒につくりましょう。</p>
+        <p class="sign">株式会社オールライト 代表取締役<br /><b>名里 雄太</b></p>
+        <a class="rc-btn rc-btn-dark" href="about.html" style="margin-top:1.2rem;">会社を知る →</a>
+      </div>
+      <div class="photo"><img src="/assets/photos/daihyo.jpg" alt="代表取締役 名里 雄太" loading="lazy" /></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WANTED 求める人物像 ===== -->
+<section class="pad">
+  <div class="wrap">
+    <div class="rc-head"><span class="lbl">求める人物像</span><div class="big">WANTED</div></div>
+    <p class="sub reveal" style="max-width:40em; margin:0 0 1.6rem; font-size:1.02rem; line-height:1.9;">今、オールライトで活躍しているメンバーには、次のような共通点があります。</p>
+    <div class="reveal" style="display:grid; gap:1rem;">
+      <div style="display:grid; grid-template-columns:auto 1fr; gap:1.2rem; align-items:center; background:var(--paper); border:1px solid var(--line); border-top:4px solid var(--azure); border-radius:16px; padding:1.4rem 1.5rem;">
+        <div style="font-family:var(--disp); font-style:italic; font-weight:900; font-size:2.6rem; color:var(--azure); line-height:1;">01</div>
+        <div><h3 style="font-family:var(--head); font-weight:900; font-size:1.15rem; margin:0 0 .3rem;">まじめで、素直な方</h3><p style="margin:0; color:var(--sub); font-size:.92rem; line-height:1.8;">教わったことを素直に受け止め、コツコツと取り組める方です。</p></div>
+      </div>
+      <div style="display:grid; grid-template-columns:auto 1fr; gap:1.2rem; align-items:center; background:var(--paper); border:1px solid var(--line); border-top:4px solid var(--azure); border-radius:16px; padding:1.4rem 1.5rem;">
+        <div style="font-family:var(--disp); font-style:italic; font-weight:900; font-size:2.6rem; color:var(--azure); line-height:1;">02</div>
+        <div><h3 style="font-family:var(--head); font-weight:900; font-size:1.15rem; margin:0 0 .3rem;">決められたことを、決められたとおりにできる方</h3><p style="margin:0; color:var(--sub); font-size:.92rem; line-height:1.8;">公共工事は、仕様書や手順どおりに進めることが基本です。ルールを守り、確実に仕事を進められる方を大切にします。</p></div>
+      </div>
+      <div style="display:grid; grid-template-columns:auto 1fr; gap:1.2rem; align-items:center; background:var(--paper); border:1px solid var(--line); border-top:4px solid var(--azure); border-radius:16px; padding:1.4rem 1.5rem;">
+        <div style="font-family:var(--disp); font-style:italic; font-weight:900; font-size:2.6rem; color:var(--azure); line-height:1;">03</div>
+        <div><h3 style="font-family:var(--head); font-weight:900; font-size:1.15rem; margin:0 0 .3rem;">報告・連絡・相談ができる方</h3><p style="margin:0; color:var(--sub); font-size:.92rem; line-height:1.8;">現場は一人では動きません。進捗や困りごとを早めに共有できる方と、チームで仕事をしたいと考えています。</p></div>
+      </div>
+      <div style="display:grid; grid-template-columns:auto 1fr; gap:1.2rem; align-items:center; background:var(--paper); border:1px solid var(--line); border-top:4px solid var(--azure); border-radius:16px; padding:1.4rem 1.5rem;">
+        <div style="font-family:var(--disp); font-style:italic; font-weight:900; font-size:2.6rem; color:var(--azure); line-height:1;">04</div>
+        <div><h3 style="font-family:var(--head); font-weight:900; font-size:1.15rem; margin:0 0 .3rem;">部活動や習い事を、長く続けてこられた方</h3><p style="margin:0; color:var(--sub); font-size:.92rem; line-height:1.8;">ひとつのことを長く続けてこられた方は、コツコツ取り組む力があると考えています。</p></div>
+      </div>
+    </div>
+    <p class="sub reveal" style="max-width:40em; margin:1.8rem 0 0; line-height:1.9;">公共工事には、法令や発注者のルールがあります。会社にも、独自のルールがあります。ルールがあることで働きやすくなると感じられる方と、一緒に働きたいと考えています。</p>
+  </div>
+</section>
+<!-- ===== INFORMATION 募集要項 ===== -->
+<section class="pad" id="youkou">
   <div class="wrap">
     <div class="rc-head left"><span class="lbl">募集要項</span><div class="big">INFORMATION</div></div>
     <div class="rc-reqwrap reveal">

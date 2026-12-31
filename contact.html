@@ -62,7 +62,7 @@
 </nav>
 
 <section class="hero" style="min-height:38vh; display:flex; align-items:flex-end;">
-  <div class="hero-bg" style="background-image:url('/assets/photos/contact-hero-maya-v5.jpg'); background-position:center 30%;"></div>
+  <div class="hero-bg" id="hero-bg" style="background-image:url('/assets/photos/contact-hero-maya-v5.jpg'); background-position:center 30%;"></div>
   <div class="hero-overlay" style="opacity:.7;"></div>
   <div class="wrap" style="position:relative; padding-block:2.6rem;">
     <p class="eyebrow">お問い合わせ</p>
@@ -120,14 +120,14 @@
           <input id="name" name="お名前" type="text" required autocomplete="name" />
         </div>
 
-        <div class="field">
+        <div class="field" id="company-field">
           <label for="company">会社名・団体名</label>
           <input id="company" name="会社名" type="text" autocomplete="organization" />
         </div>
 
         <div class="msg-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
           <div class="field">
-            <label for="email">メールアドレス<span class="req">必須</span></label>
+            <label for="email">メールアドレス<span class="req" id="email-req">必須</span></label>
             <input id="email" name="メールアドレス" type="email" required autocomplete="email" />
           </div>
           <div class="field">
@@ -136,7 +136,7 @@
           </div>
         </div>
 
-        <div class="field">
+        <div class="field" id="message-field">
           <label for="message">お問い合わせ内容<span class="req" id="msg-req">必須</span></label>
           <textarea id="message" name="お問い合わせ内容" rows="6" required placeholder="案件の概要、ご希望などをご記入ください。"></textarea>
         </div>
@@ -207,15 +207,32 @@
     var telReq = document.getElementById("tel-req");
     var msg = document.getElementById("message");
     var msgReq = document.getElementById("msg-req");
+    var companyField = document.getElementById("company-field");
+    var companyInput = document.getElementById("company");
+    var msgField = document.getElementById("message-field");
+    var emailReq = document.getElementById("email-req");
+    var email = document.getElementById("email");
+    var heroBg = document.getElementById("hero-bg");
+    var heroOrig = heroBg ? heroBg.style.backgroundImage : "";
     function sync(){
       var on = !!sel && sel.value === kyu;
       if (block) block.style.display = on ? "" : "none";
       if (callable) { callable.disabled = !on; callable.required = on; }
-      if (kouji) { kouji.disabled = !on; kouji.required = false; }
+      if (kouji) {
+        kouji.disabled = on; kouji.required = false;
+        kouji.style.display = on ? "none" : "";
+        if (kouji.previousElementSibling) kouji.previousElementSibling.style.display = on ? "none" : "";
+      }
       if (tel) tel.required = on;
       if (telReq) telReq.style.display = on ? "" : "none";
-      if (msg) msg.required = !on;
+      if (msg) { msg.required = !on; msg.disabled = on; }
       if (msgReq) msgReq.style.display = on ? "none" : "";
+      if (msgField) msgField.style.display = on ? "none" : "";
+      if (companyField) companyField.style.display = on ? "none" : "";
+      if (companyInput) companyInput.disabled = on;
+      if (email) email.required = !on;
+      if (emailReq) { emailReq.textContent = on ? "任意" : "必須"; emailReq.style.color = on ? "var(--muted)" : ""; }
+      if (heroBg) heroBg.style.backgroundImage = on ? "url('/assets/photos/work-hospital.jpg')" : heroOrig;
       var ki = document.getElementById("kyu-intro"); if (ki) ki.style.display = on ? "" : "none";
     }
     if (sel) sel.addEventListener("change", sync);

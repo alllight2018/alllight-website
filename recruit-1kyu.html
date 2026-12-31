@@ -345,14 +345,18 @@
     .k1-bar{ display:block; transform:translateY(calc(100% + 40px)); transition:transform .25s ease; }
     .k1-bar.on{ transform:none; }
     .k1-quote{ grid-template-columns:1fr; }
+    .k1-page .rule{ padding-left:0 !important; padding-right:0 !important; }
+    .k1-page [style*="border-left:1px solid var(--k-line)"]{ border-left:0 !important; border-right:0 !important; padding-left:0 !important; padding-right:0 !important; }
+    .k1-page div[style*="border-top:3px solid var(--k-blue)"]{ border-top:1px solid var(--k-line) !important; }
   }
+  .k1-page .rc-entry{ border-radius:2px; box-shadow:none; }
 </style>
 </head>
 <body class="rc k1-page">
 
 <!-- ===== 固定ヘッダー ===== -->
 <header class="rc-header">
-  <a class="brand" href="./"><b>ALLLIGHT</b><span>株式会社オールライト 採用サイト</span></a>
+  <a class="brand" href="./" aria-label="株式会社オールライト トップへ"><img src="/assets/logo.svg" alt="株式会社オールライト" width="150" height="23" style="height:23px; width:auto;" /></a>
   <nav class="rc-nav">
     <a class="rc-entry" href="contact.html?type=kyu1">電話で話す</a>
     <button class="rc-burger nav-toggle" aria-label="メニュー" aria-controls="mmenu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -403,7 +407,7 @@
 <section>
   <div class="wrap">
     <h2 class="mj"><span class="ph">早く帰れるのは、</span><span class="ph">書類を一人で</span><span class="ph">持たないからです。</span></h2>
-    <p style="margin-top:20px; max-width:44em; color:var(--k-sub);">社長が施工管理の仕事を書き出したら、約半分が書類づくりでした。社長の書類は、事務のスタッフが先に作り、社長が確かめて出す形に変えました。施工管理の全員に広げている途中です。</p>
+    <p style="margin-top:20px; max-width:44em; color:var(--k-sub);">社長が施工管理の仕事を書き出したら、約半分が書類づくりでした。社長の書類は、事務のスタッフが先に作り、社長が確かめて出す形に変えました。</p>
     <div style="margin-top:48px; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:0;">
       <div class="rule" style="padding:26px 24px 26px 0;"><p style="font-size:13px; color:var(--k-blue); letter-spacing:.1em;">事務</p><p class="mj" style="font-size:22px; margin-top:6px;">先に作る</p><p class="sub" style="margin-top:8px;">検査の記録、写真、完成書類など</p></div>
       <div class="rule" style="padding:26px 24px; border-left:1px solid var(--k-line); border-right:1px solid var(--k-line); border-top:3px solid var(--k-blue);"><p style="font-size:13px; color:var(--k-blue); letter-spacing:.1em;">施工管理（あなた）</p><p class="mj" style="font-size:22px; margin-top:6px;">確かめて、決める</p><p class="sub" style="margin-top:8px;">現場を見る時間と、判断する時間を残します。</p></div>
