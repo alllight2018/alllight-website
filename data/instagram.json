@@ -2,11 +2,36 @@
   "note": "Instagram連携データ。scripts/fetch-instagram.mjs がGraph APIトークン(IG_TOKEN/IG_USER_ID)で自動更新します。トークン未設定の間は、この注目投稿(プレースホルダ)が表示されます。画像は重複しない自社の実写真を使用。",
   "profile": "https://www.instagram.com/alllight2018/",
   "posts": [
-    { "image": "/assets/photos/work-iwazono-cubicle-blur.jpg", "permalink": "https://www.instagram.com/alllight2018/", "caption": "受変電（キュービクル）設備の施工。まちの電気を支える心臓部です。" },
-    { "image": "/assets/photos/work-higashinada-shomei.jpg", "permalink": "https://www.instagram.com/alllight2018/", "caption": "公共施設のLED照明改修。明るく、省エネに。" },
-    { "image": "/assets/photos/chourei-ky.jpg", "permalink": "https://www.instagram.com/alllight2018/", "caption": "一日の始まりは朝礼・KYから。安全第一で今日も現場へ。" },
-    { "image": "/assets/photos/work-hiyodori-tunnel-blur.jpg", "permalink": "https://www.instagram.com/alllight2018/", "caption": "夜間のトンネル工事。人が休む時間に、まちのインフラを守る。" },
-    { "image": "/assets/photos/building-night.jpg", "permalink": "https://www.instagram.com/alllight2018/", "caption": "完工。まちに、光を灯す。" },
-    { "image": "/assets/photos/team-genba.jpg", "permalink": "https://www.instagram.com/alllight2018/", "caption": "現場は、チームで動く。資材・工具の確認も全員で。" }
-  ]
+    {
+      "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/778504791_18099390536526709_3690634509601101689_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=wtHPaQsGvBMQ7kNvwFTFVh4&_nc_oc=AdpP8LC0NPM_i0apOLZElUGwnMIMMK6Ywj0EI-ZRte-xUvdEZCwMvhKrXHnNz3jNoog&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=idT6bXSdadItNGcYbEjCGQ&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQbQ4VvEmug5T5tJYw_sbE-paPr8Xh9TL9NwzEdoG9obwQ&oe=6B3BD082",
+      "permalink": "https://www.instagram.com/p/DcQniFlvzjz/",
+      "caption": "今日は　いつも経営の勉強させていただいている。\n株式会社武蔵野の小山社長が会社訪問に来ていただきました！\n仕事をやりやすくする環境整備や\n社内のコミュニケーショ"
+    },
+    {
+      "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.71878-15/657325877_2140526436762161_6579036306583490802_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=P_P54kkpnfkQ7kNvwEinEEl&_nc_oc=AdqQWysdiNLye7lby3rEDG2ikE2d8CEftdtmuf2oXYvrCp4SqtH80fJ_3O_jJon2k1s&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=idT6bXSdadItNGcYbEjCGQ&_nc_tpa=Q5bMBQKMQ4fqfna9n1Ruor7EMv4JWDnDEPNA1fWCFBS8YovCCBUIq1rOPAVvebIzRVEqY49KtniVuPbYig&_nc_ct=FQQlBhUKLDwVChUIAAAA&oh=00_AQZ6yCkcXIoMIQjl6m-Kle3ysbVsXjaL_lB9qN6kGd9ubw&oe=6B3BF1B2",
+      "permalink": "https://www.instagram.com/reel/DWfnpxRjyuv/",
+      "caption": "神戸市評定等級通知書が届きました。\nずっと目標にされていた社長の夢が叶いました✨"
+    },
+    {
+      "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/639952845_18077551745526709_8886835734675115678_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=9Day8dRbfzAQ7kNvwF-FXLe&_nc_oc=AdoalQR3VeIiwUw5IfzmtRjccbKwxjLx44lak4l_CA0YySY58H_3Wl1JgK92TBCRV2E&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=idT6bXSdadItNGcYbEjCGQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYPs1p_bPY17xQ1OGLfyiAQ68XZ_QFRWd_8tbufiI6OmQ&oe=6B3BFD50",
+      "permalink": "https://www.instagram.com/p/DVNGKFJCdE_/",
+      "caption": "オールライト最高得点‼️\n工事点数86点をいただきました·͜· ︎︎ᕷ\nぶちあげ！\n\n#電気工事 #電気工事士 #オールライト\n#工事"
+    },
+    {
+      "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/572301373_18065657105526709_5595559904226473583_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XPg4plIjNrcQ7kNvwEaQ2rS&_nc_oc=AdrdOdtC7WoGZYkJS4n5jid-vtSrcm5qm7vk8lwdwUpudosVnFQRvRow7V-NIPYVtmc&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=idT6bXSdadItNGcYbEjCGQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZizgOEDKcHB6EEAenXY-bFu_S_y5BpbwR-3xR8xo_CYw&oe=6B3BF542",
+      "permalink": "https://www.instagram.com/p/DQWHCJrCVrb/",
+      "caption": "株式会社オールライトがユースエール認定企業に選ばれました！\n\n#ユースエール認定企業"
+    },
+    {
+      "image": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/522402543_18054353840526709_6216017193506711442_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=UNOrNYiIZN8Q7kNvwGqEfs_&_nc_oc=Ado1NfxbTdo2rBFYFkIJN2KPwmqjTsrQot9K86rG_C45mGEZDscvRDgX45nDyDrTKCc&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=idT6bXSdadItNGcYbEjCGQ&_nc_tpa=Q5bMBQLnva8aqVGXBaSyvjoE-x7DFduUjz-vjvGk5zIdq7k8NlBQQvlFGDty4FVB0Ebvu2KrdTp-q_eqOQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQbGflmW64WBWWYGIBNVxsveniBQrCJRf3DGOm-g8kznzA&oe=6B3BFF9B",
+      "permalink": "https://www.instagram.com/reel/DM2Tdt0PCj8/",
+      "caption": "「孫の手」ってどれ？ 親子で電気工事用具クイズ～番外編～ \n\n#電気工事士 #オールライト #クイズ"
+    },
+    {
+      "image": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/522201995_18054353624526709_8877923338829740091_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=-lCNzcI746UQ7kNvwFZLY1k&_nc_oc=Adq7sykOkslAX3d9vWjZ6VcQwvgfogvca4dZFvzm_TXfwnEAUSiy79z_Xm7nxB6jSDY&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=idT6bXSdadItNGcYbEjCGQ&_nc_tpa=Q5bMBQLJkzFCVBu2Osl18-vjGzkG632ttdGNuFY38RE5paJQseg9JTqbVo6keDiq8SswyhsQ5PkllQxwzg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQaW48XlEia5zm_iAIWl0FWpNC1kQ7sGwVpkcH5P2BSbiQ&oe=6B3BE011",
+      "permalink": "https://www.instagram.com/reel/DMzusn7PQg0/",
+      "caption": "「ウィンチ」ってどれ？ 親子で電気工事用具クイズ！ \n\n#電気工事士 #オールライト #クイズ"
+    }
+  ],
+  "updated_at": "2026-12-31T08:24:49.836Z"
 }
