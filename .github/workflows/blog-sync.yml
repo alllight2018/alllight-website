@@ -3,6 +3,8 @@ name: 現場ブログ自動連携（Supabase → Web）
 # 社内アプリ(Supabase)で「公開」に設定された記事を、
 # 定期的に／Webhook 経由で取り込み、静的HTMLを再生成してコミットします。
 on:
+  push:
+    branches: [claude/hp-renewal-public-works-3gczg9]
   schedule:
     - cron: "0 */6 * * *"        # 6時間ごと
   workflow_dispatch:              # 手動実行
@@ -10,11 +12,18 @@ on:
     types: [blog-updated]
 
 permissions:
-  contents: write
+  contents: read
+
+# 同じ公開ブランチへの更新処理とデプロイを直列化する。
+concurrency:
+  group: alllight-site-publish
+  cancel-in-progress: false
 
 jobs:
   sync:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,6 +34,7 @@ jobs:
           node-version: "20"
 
       - name: サイトを生成（地域SEO＋Instagram＋現場レポート）
+        if: github.event_name != 'push'
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
@@ -34,6 +44,7 @@ jobs:
         run: npm run build
 
       - name: 変更をコミット＆プッシュ
+        if: github.event_name != 'push'
         run: |
           git config user.name "alllight-blog-bot"
           git config user.email "bot@users.noreply.github.com"
@@ -44,3 +55,36 @@ jobs:
           else
             echo "変更はありません。"
           fi
+
+      # GitHubのボットトークンによるpushだけではPagesのビルドが起動しない。
+      # リポジトリ内の確定済みファイルのみを公開用アーティファクトにする。
+      - name: 公開ファイルを準備
+        run: |
+          mkdir -p _site
+          git archive HEAD | tar -x -C _site
+          test -s _site/index.html
+          test -s _site/recruit.html
+
+      - name: Pagesアーティファクトをアップロード
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    # 公開元をGitHub Actionsに切り替えるまではテストのみ。
+    if: vars.PAGES_ACTIONS_ENABLED == 'true'
+    needs: sync
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Pages設定
+        uses: actions/configure-pages@v5
+      - name: サイト公開
+        id: deployment
+        uses: actions/deploy-pages@v4
