@@ -202,6 +202,24 @@
   .rc-entrybig .big{font-size:clamp(3.4rem,18vw,11rem);}
   .rc-hero .cta .rc-btn-ghost{color:#fff;}
   .rc-entrybig .rc-btn-ghost{border-color:rgba(255,255,255,.4);}
+  /* ===== 追加v2：縦書きコピー・交互の写真カード・タイムライン ===== */
+  .rc-tate{position:absolute; right:clamp(1rem,4vw,3rem); top:50%; transform:translateY(-50%); z-index:2;
+    writing-mode:vertical-rl; font-family:var(--head); font-weight:900; font-size:clamp(1.1rem,2.6vw,1.6rem);
+    letter-spacing:.3em; color:rgba(255,255,255,.92); border-left:2px solid var(--azure-2); padding-left:.8rem;}
+  @media (max-width:760px){ .rc-tate{display:none;} }
+  .rc-split{display:grid; grid-template-columns:1fr 1fr; background:#fff; border-radius:20px; overflow:hidden;
+    box-shadow:0 24px 60px -30px rgba(16,20,27,.35);}
+  .rc-split .ph{min-height:340px; background-size:cover; background-position:center;}
+  .rc-split.rev .ph{order:2;}
+  .rc-split .tx{padding:clamp(1.6rem,4vw,2.6rem);}
+  .rc-split .tx h3{font-family:var(--head); font-weight:900; font-size:clamp(1.25rem,3.2vw,1.7rem); line-height:1.55; margin:.9rem 0 1rem;}
+  .rc-split .tx p{line-height:1.95; color:var(--sub); font-size:.95rem; margin:0;}
+  .rc-tag{display:inline-block; background:var(--azure); color:#fff; font-weight:900; font-size:.78rem; letter-spacing:.14em; padding:.3rem .8rem; border-radius:999px;}
+  .rc-tl{margin-top:1.2rem; border-left:2px solid var(--line); padding-left:1.3rem; display:grid; gap:1rem;}
+  .rc-tl div{position:relative; font-size:.94rem; line-height:1.7; color:var(--ink);}
+  .rc-tl div::before{content:""; position:absolute; left:calc(-1.3rem - 6px); top:.5em; width:10px; height:10px; border-radius:50%; background:var(--azure); box-shadow:0 0 0 4px #fff;}
+  .rc-tl b{font-family:var(--disp); font-style:italic; font-weight:900; color:var(--azure); font-size:1.05rem; margin-right:.7rem;}
+  @media (max-width:760px){ .rc-split{grid-template-columns:1fr;} .rc-split.rev .ph{order:0;} .rc-split .ph{min-height:220px;} }
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://alllight2018.com/"}, {"@type": "ListItem", "position": 2, "name": "採用情報", "item": "https://alllight2018.com/recruit.html"}]}
@@ -331,6 +349,7 @@
 <section class="rc-hero">
   <div class="bg"></div>
   <div class="ghost" aria-hidden="true">1ST</div>
+  <div class="rc-tate" aria-hidden="true">給料も裁量も、あきらめない。</div>
   <div class="inner wrap" style="max-width:880px;">
     <span class="eyebrow">1級電気工事施工管理技士の方へ</span>
     <h1>子どもが起きている時間に、家に帰れる<span style="white-space:nowrap;">施工管理。</span><br />給料も裁量も、あきらめない。</h1>
@@ -408,34 +427,45 @@
   </div>
 </section>
 
-<!-- ===== DAILY ===== -->
+<!-- ===== DAILY (split) ===== -->
 <section class="pad" style="background:var(--paper-2);">
   <div class="wrap" style="max-width:1000px;">
     <div class="rc-head left">
       <span class="lbl">入ったあとの、毎日のこと</span>
       <div class="big">EVERYDAY</div>
     </div>
-    <div class="rc-ben">
-      <div class="rc-bencard">
-        <h4>時間</h4>
-        <ul>
-          <li>始業8時、定時17時（現場により変わります）</li>
-          <li>月に1回、社長と15分話す時間</li>
-        </ul>
+    <div class="rc-split">
+      <div class="ph" style="background-image:url('assets/photos/morning-meeting.jpg');" role="img" aria-label="朝礼の様子"></div>
+      <div class="tx">
+        <span class="rc-tag">時間</span>
+        <h3>始業8時、定時17時。<br />毎日の時間は、はっきり決めています。</h3>
+        <div class="rc-tl">
+          <div><b>8:00</b>始業（現場により変わります）</div>
+          <div><b>月1回</b>社長と15分話す時間</div>
+          <div><b>17:00</b>定時（現場により変わります）</div>
+        </div>
       </div>
-      <div class="rc-bencard">
-        <h4>休み</h4>
-        <ul>
-          <li>施工管理部は、休みの日に仕事の連絡を返さなくてよい決まり</li>
-          <li>完全週休2日制／年間休日120日</li>
-        </ul>
-      </div>
-      <div class="rc-bencard">
-        <h4>手当・支援</h4>
-        <ul>
-          <li>1級の資格手当は月1万円</li>
-          <li>転居が必要な方は家賃の半分を会社が負担（上限月4万円）</li>
-        </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REST & ALLOWANCE (split, reversed) ===== -->
+<section class="pad">
+  <div class="wrap" style="max-width:1000px;">
+    <div class="rc-head">
+      <span class="lbl">休みと手当</span>
+      <div class="big">REST</div>
+    </div>
+    <div class="rc-split rev">
+      <div class="ph" style="background-image:url('assets/photos/work-cable-komatsu.jpg');" role="img" aria-label="現場の作業"></div>
+      <div class="tx">
+        <span class="rc-tag">休み</span>
+        <h3>休みの日は、仕事の連絡を<br />返さなくてよい決まりです。</h3>
+        <p>完全週休2日制／年間休日120日。土日に出る日があるときは、別の日に休みます。</p>
+        <div class="rc-tl" style="margin-top:1.4rem;">
+          <div><b>手当</b>1級の資格手当は月1万円</div>
+          <div><b>住まい</b>転居が必要な方は家賃の半分を会社が負担（上限月4万円）</div>
+        </div>
       </div>
     </div>
   </div>
@@ -532,6 +562,7 @@
 </main>
 
 <a class="rc-sticky" href="contact.html?type=kyu1">15分だけ電話で話す</a>
+
 
 
 
