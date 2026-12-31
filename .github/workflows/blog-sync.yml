@@ -40,7 +40,7 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: "0" # TEST: 失敗時の通知を確かめるための一時的な変更（確認後に戻す）
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
           SITE_ORIGIN: https://alllight2018.com
         run: npm run build
 
