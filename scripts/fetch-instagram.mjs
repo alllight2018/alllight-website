@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
- * Instagram API with Instagram Login から @alllight2018 の最新投稿を取得。
- * GitHub Actions Secrets: IG_TOKEN（長期トークン）, IG_USER_ID（InstagramユーザーID）。
- * instagram_business_basic 権限が必要。公開HTMLやログにトークンは出力しない。
+ * Instagram API with Unified Login から @alllight2018 の最新投稿を取得。
+ * GitHub Actions Secrets: IG_TOKEN（システムユーザーアクセストークン）, IG_USER_ID（InstagramアカウントID）。
+ * instagram_basic 権限が必要。公開HTMLやログにトークンは出力しない。
  * 未設定・取得失敗時は最後に取得した投稿データを維持する。
  */
 import { readFile, writeFile } from "node:fs/promises";
@@ -17,7 +17,7 @@ const USERNAME = "alllight2018";
 const VERSION = "v27.0";
 
 async function graph(path, params) {
-  const url = new URL("https://graph.instagram.com/" + VERSION + "/" + path);
+  const url = new URL("https://graph.facebook.com/" + VERSION + "/" + path);
   for (const [key, value] of Object.entries(params)) url.searchParams.set(key, value);
   const res = await fetch(url, {
     headers: { Authorization: "Bearer " + IG_TOKEN },
