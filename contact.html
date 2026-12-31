@@ -79,6 +79,10 @@
       </p>
 
       <!-- FormSubmit（GitHub Pages 対応・送信後 thanks.html へ遷移。info@alllight2018.com に届きます） -->
+      <div id="kyu-intro" style="display:none; margin-bottom:1.6rem;">
+        <p style="font-weight:700; font-size:18px; color:var(--navy);">15分だけ、電話で話しませんか</p>
+        <p class="text-sub" style="margin-top:.4rem; line-height:1.85;">代表の名里が話します。履歴書はいりません。</p>
+      </div>
       <form name="contact" method="POST" action="https://formsubmit.co/info@alllight2018.com">
         <input type="hidden" name="_next" value="https://alllight2018.com/thanks.html" />
         <input type="hidden" name="_subject" value="【HP】お問い合わせがありました" />
@@ -211,6 +215,7 @@
       if (telReq) telReq.style.display = on ? "" : "none";
       if (msg) msg.required = !on;
       if (msgReq) msgReq.style.display = on ? "none" : "";
+      var ki = document.getElementById("kyu-intro"); if (ki) ki.style.display = on ? "" : "none";
     }
     if (sel) sel.addEventListener("change", sync);
     sync();
