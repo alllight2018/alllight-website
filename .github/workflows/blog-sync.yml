@@ -63,11 +63,11 @@ jobs:
           PROBLEM: ${{ steps.ig.outputs.problem }}
           REASON: ${{ steps.ig.outputs.reason }}
         run: |
-          gh label create instagram-alert --color D93F0B --description "Instagram自動表示の確認" --force >/dev/null 2>&1 || true
           open=$(gh issue list --label instagram-alert --state open --json number --jq '.[].number')
           if [ "$PROBLEM" = "true" ]; then
             if [ -z "$open" ]; then
               body="Instagram投稿の取得に失敗しました（理由: ${REASON}）。前の投稿はそのまま残っています。"$'\n\n'"対応後は、このIssueを閉じてください。"
+              gh label create instagram-alert --color D93F0B --description "Instagram自動表示の確認" --force >/dev/null 2>&1 || true
               gh issue create --label instagram-alert --title "Instagram自動表示に確認が必要です" --body "$body"
             fi
           else
