@@ -9,6 +9,12 @@ import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
+// 取得の結果を data/instagram-status.json に残す（GitHub Actionsが読み、失敗時にIssueを作る）。トークンは書かない。
+async function writeStatus(ok, reason) {
+  const body = { checked_at: new Date().toISOString(), ok, problem: !ok, reason };
+  await writeFile(join(dirname(fileURLToPath(import.meta.url)), "..", "data", "instagram-status.json"), JSON.stringify(body, null, 2) + "\n", "utf8").catch(() => {});
+}
+
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const IG_TOKEN = process.env.IG_TOKEN?.trim();
 const IG_USER_ID = process.env.IG_USER_ID?.trim();
@@ -45,6 +51,7 @@ function safeHttps(value, instagramOnly = false) {
 async function main() {
   if (!IG_TOKEN || !IG_USER_ID) {
     console.log("Instagram取得スキップ: IG_TOKEN / IG_USER_ID 未設定。既存データを維持。");
+    await writeStatus(false, "not_configured");
     return;
   }
   if (!/^\d+$/.test(IG_USER_ID)) throw new Error("IG_USER_ID must contain only digits");
@@ -72,12 +79,14 @@ async function main() {
   const data = { ...existing, profile: PROFILE, posts, updated_at: new Date().toISOString() };
   await writeFile(outPath, JSON.stringify(data, null, 2) + "\n", "utf8");
   console.log("Instagram投稿 " + posts.length + " 件を更新しました。");
+  await writeStatus(true, null);
 }
 
-main().catch((e) => {
+main().catch(async (e) => {
   // 想定内のエラーのみ表示。URLやレスポンス本文は出力しない。
   const message = String(e?.message || "");
   const known = /^Instagram API HTTP [0-9]+ . code (?:[0-9]+|unknown)$/.test(message) ||
     ["Instagram account does not match @alllight2018", "No usable Instagram media returned", "IG_USER_ID must contain only digits"].includes(message);
   console.warn("::warning::Instagram取得に失敗しました。既存データを維持します。" + (known ? " " + message : ""));
+  await writeStatus(false, known ? "api_error" : "unknown_error");
 });

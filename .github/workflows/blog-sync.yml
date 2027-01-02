@@ -24,6 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      issues: write   # Instagram取得の失敗をIssueで知らせるため
     steps:
       - uses: actions/checkout@v4
         with:
@@ -42,6 +43,38 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           SITE_ORIGIN: https://alllight2018.com
         run: npm run build
+
+      - name: Instagramの状態を確認
+        id: ig
+        if: always() && github.event_name != 'push'
+        run: |
+          if [ -f data/instagram-status.json ]; then
+            echo "problem=$(jq -r '.problem // false' data/instagram-status.json)" >> "$GITHUB_OUTPUT"
+            echo "reason=$(jq -r '.reason // ""' data/instagram-status.json)" >> "$GITHUB_OUTPUT"
+          else
+            echo "problem=true" >> "$GITHUB_OUTPUT"
+            echo "reason=no_status" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 問題があればIssueで知らせる（直ればIssueを閉じる）
+        if: always() && github.event_name != 'push' && steps.ig.outputs.problem != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROBLEM: ${{ steps.ig.outputs.problem }}
+          REASON: ${{ steps.ig.outputs.reason }}
+        run: |
+          open=$(gh issue list --label instagram-alert --state open --json number --jq '.[].number')
+          if [ "$PROBLEM" = "true" ]; then
+            if [ -z "$open" ]; then
+              body="Instagram投稿の取得に失敗しました（理由: ${REASON}）。前の投稿はそのまま残っています。"$'\n\n'"対応後は、このIssueを閉じてください。"
+              gh label create instagram-alert --color D93F0B --description "Instagram自動表示の確認" --force >/dev/null 2>&1 || true
+              gh issue create --label instagram-alert --title "Instagram自動表示に確認が必要です" --body "$body"
+            fi
+          else
+            for n in $open; do
+              gh issue close "$n" --comment "Instagram取得が正常に戻りました（自動で閉じています）。"
+            done
+          fi
 
       - name: 変更をコミット＆プッシュ
         if: github.event_name != 'push'
